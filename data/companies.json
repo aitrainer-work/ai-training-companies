@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-02T08:23:15.530Z",
+  "generated_at": "2026-12-17T06:00:27.229Z",
   "title": "AI training companies",
   "description": "Companies that pay people to train and evaluate AI models: who they are, how they hire, how they pay, and what their live listings pay. Curated fields are checked against each company's own pages; see sources per record.",
   "source_url": "https://aitrainer.work/open-data/companies",
@@ -58,37 +58,37 @@
         "Stripe is the only payout method, and the first payout has a 7-day hold"
       ],
       "listings": {
-        "active": 249,
-        "last_90d": 296,
+        "active": 274,
+        "last_90d": 275,
         "first_seen": "2026-06-08",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-14"
       },
       "pay_observed_hourly_usd": {
-        "median": 88,
-        "p25": 75,
+        "median": 83,
+        "p25": 63,
         "p75": 115,
-        "n": 205
+        "n": 217
       },
       "top_domains": [
+        {
+          "domain": "STEM",
+          "listings": 53
+        },
         {
           "domain": "Languages",
           "listings": 51
         },
         {
-          "domain": "Generalist",
-          "listings": 34
-        },
-        {
-          "domain": "STEM",
-          "listings": 30
-        },
-        {
           "domain": "Business",
-          "listings": 25
+          "listings": 28
         },
         {
           "domain": "Healthcare",
-          "listings": 25
+          "listings": 28
+        },
+        {
+          "domain": "Generalist",
+          "listings": 22
         }
       ],
       "trustpilot_organic": null,
@@ -212,37 +212,37 @@
         "Every project starts with a calibration phase where sample work is reviewed"
       ],
       "listings": {
-        "active": 26,
-        "last_90d": 93,
+        "active": 270,
+        "last_90d": 382,
         "first_seen": "2026-03-24",
-        "last_seen": "2026-10-29"
+        "last_seen": "2026-11-19"
       },
       "pay_observed_hourly_usd": {
-        "median": 26,
-        "p25": 23,
-        "p75": 75,
-        "n": 26
+        "median": 48,
+        "p25": 25,
+        "p75": 80,
+        "n": 270
       },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 16
-        },
-        {
-          "domain": "Generalist",
-          "listings": 5
-        },
-        {
-          "domain": "Data Science",
-          "listings": 3
+          "listings": 62
         },
         {
           "domain": "Software Engineering",
-          "listings": 1
+          "listings": 47
+        },
+        {
+          "domain": "Generalist",
+          "listings": 39
+        },
+        {
+          "domain": "STEM",
+          "listings": 24
         },
         {
           "domain": "Business",
-          "listings": 1
+          "listings": 20
         }
       ],
       "trustpilot_organic": {
@@ -469,20 +469,25 @@
       "pros": [],
       "cons": [],
       "listings": {
-        "active": 47,
-        "last_90d": 49,
+        "active": 70,
+        "last_90d": 72,
         "first_seen": "2026-10-14",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-16"
       },
-      "pay_observed_hourly_usd": null,
+      "pay_observed_hourly_usd": {
+        "median": 18,
+        "p25": 7,
+        "p75": 18,
+        "n": 23
+      },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 25
+          "listings": 47
         },
         {
           "domain": "Voice Acting",
-          "listings": 20
+          "listings": 21
         },
         {
           "domain": "Generalist",
@@ -518,27 +523,13 @@
       "pros": [],
       "cons": [],
       "listings": {
-        "active": 52,
+        "active": 0,
         "last_90d": 52,
         "first_seen": "2026-10-15",
         "last_seen": "2026-10-15"
       },
-      "pay_observed_hourly_usd": {
-        "median": 15,
-        "p25": 8,
-        "p75": 25,
-        "n": 47
-      },
-      "top_domains": [
-        {
-          "domain": "Languages",
-          "listings": 48
-        },
-        {
-          "domain": "Generalist",
-          "listings": 4
-        }
-      ],
+      "pay_observed_hourly_usd": null,
+      "top_domains": [],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/perle",
       "sources": {
@@ -568,20 +559,24 @@
       "pros": [],
       "cons": [],
       "listings": {
-        "active": 9,
-        "last_90d": 9,
+        "active": 18,
+        "last_90d": 27,
         "first_seen": "2026-10-18",
-        "last_seen": "2026-10-29"
+        "last_seen": "2026-12-16"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
         {
           "domain": "Software Engineering",
-          "listings": 6
+          "listings": 13
         },
         {
-          "domain": "Arts & Design",
-          "listings": 3
+          "domain": "STEM",
+          "listings": 4
+        },
+        {
+          "domain": "Design",
+          "listings": 1
         }
       ],
       "trustpilot_organic": null,
@@ -615,30 +610,13 @@
       "pros": [],
       "cons": [],
       "listings": {
-        "active": 6,
-        "last_90d": 6,
-        "first_seen": "2026-10-22",
-        "last_seen": "2026-10-22"
+        "active": 0,
+        "last_90d": 16,
+        "first_seen": "2026-11-12",
+        "last_seen": "2026-11-12"
       },
       "pay_observed_hourly_usd": null,
-      "top_domains": [
-        {
-          "domain": "Generalist",
-          "listings": 3
-        },
-        {
-          "domain": "Biology",
-          "listings": 1
-        },
-        {
-          "domain": "Cybersecurity",
-          "listings": 1
-        },
-        {
-          "domain": "Finance",
-          "listings": 1
-        }
-      ],
+      "top_domains": [],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/respondent",
       "sources": {
@@ -748,13 +726,39 @@
         "Camera equipment ships to you and goes back when the engagement ends"
       ],
       "listings": {
-        "active": 0,
-        "last_90d": 60,
+        "active": 20,
+        "last_90d": 20,
         "first_seen": "2026-09-20",
-        "last_seen": "2026-09-23"
+        "last_seen": "2026-12-16"
       },
-      "pay_observed_hourly_usd": null,
-      "top_domains": [],
+      "pay_observed_hourly_usd": {
+        "median": 35,
+        "p25": 24,
+        "p75": 55,
+        "n": 20
+      },
+      "top_domains": [
+        {
+          "domain": "Generalist",
+          "listings": 14
+        },
+        {
+          "domain": "Software Engineering",
+          "listings": 2
+        },
+        {
+          "domain": "STEM",
+          "listings": 1
+        },
+        {
+          "domain": "Legal",
+          "listings": 1
+        },
+        {
+          "domain": "Healthcare",
+          "listings": 1
+        }
+      ],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/claru",
       "sources": {
@@ -992,7 +996,7 @@
       ],
       "listings": {
         "active": 0,
-        "last_90d": 11,
+        "last_90d": 0,
         "first_seen": "2026-08-10",
         "last_seen": "2026-08-10"
       },
@@ -1117,37 +1121,37 @@
         "You can't take projects about an employer you worked for in the last six months"
       ],
       "listings": {
-        "active": 189,
-        "last_90d": 289,
+        "active": 1016,
+        "last_90d": 1071,
         "first_seen": "2026-03-23",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-16"
       },
       "pay_observed_hourly_usd": {
         "median": 80,
         "p25": 70,
         "p75": 100,
-        "n": 185
+        "n": 1006
       },
       "top_domains": [
         {
           "domain": "Business",
-          "listings": 72
+          "listings": 452
+        },
+        {
+          "domain": "Finance",
+          "listings": 123
         },
         {
           "domain": "Generalist",
-          "listings": 59
+          "listings": 109
+        },
+        {
+          "domain": "Languages",
+          "listings": 102
         },
         {
           "domain": "Software Engineering",
-          "listings": 16
-        },
-        {
-          "domain": "Healthcare",
-          "listings": 11
-        },
-        {
-          "domain": "Humanities",
-          "listings": 8
+          "listings": 38
         }
       ],
       "trustpilot_organic": {
@@ -1222,13 +1226,39 @@
         "Identity verification and a background check are part of onboarding"
       ],
       "listings": {
-        "active": 0,
-        "last_90d": 210,
+        "active": 184,
+        "last_90d": 255,
         "first_seen": "2026-01-01",
-        "last_seen": "2026-09-26"
+        "last_seen": "2026-11-19"
       },
-      "pay_observed_hourly_usd": null,
-      "top_domains": [],
+      "pay_observed_hourly_usd": {
+        "median": 85,
+        "p25": 75,
+        "p75": 120,
+        "n": 184
+      },
+      "top_domains": [
+        {
+          "domain": "STEM",
+          "listings": 60
+        },
+        {
+          "domain": "Generalist",
+          "listings": 30
+        },
+        {
+          "domain": "Business",
+          "listings": 26
+        },
+        {
+          "domain": "Healthcare",
+          "listings": 12
+        },
+        {
+          "domain": "Legal",
+          "listings": 8
+        }
+      ],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/handshake",
       "sources": {
@@ -1285,9 +1315,9 @@
       ],
       "listings": {
         "active": 0,
-        "last_90d": 15,
+        "last_90d": 28,
         "first_seen": "2026-08-21",
-        "last_seen": "2026-08-21"
+        "last_seen": "2026-11-23"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [],
@@ -1343,36 +1373,36 @@
         "No pay rates published on the careers homepage"
       ],
       "listings": {
-        "active": 95,
-        "last_90d": 133,
+        "active": 92,
+        "last_90d": 92,
         "first_seen": "2026-04-17",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-14"
       },
       "pay_observed_hourly_usd": {
         "median": 15,
         "p25": 15,
-        "p75": 33,
-        "n": 32
+        "p75": 25,
+        "n": 31
       },
       "top_domains": [
         {
           "domain": "Generalist",
-          "listings": 71
+          "listings": 72
         },
         {
           "domain": "Data Science",
-          "listings": 16
-        },
-        {
-          "domain": "STEM",
-          "listings": 3
+          "listings": 15
         },
         {
           "domain": "Software Engineering",
           "listings": 2
         },
         {
-          "domain": "Voice Acting",
+          "domain": "Business",
+          "listings": 1
+        },
+        {
+          "domain": "Languages",
           "listings": 1
         }
       ],
@@ -1663,7 +1693,7 @@
         "stripe",
         "wise"
       ],
-      "eligible_countries": "130+ countries via Stripe, plus Brazil, UAE, Nepal and Turkey via Wise; about 100 listed countries can't be onboarded",
+      "eligible_countries": "107 countries: 103 via Stripe, plus Brazil, UAE, Nepal and Turkey via Wise; 146 listed as unsupported, including Kenya, Pakistan and Ukraine",
       "hiring_steps": [
         "application",
         "ai_interview",
@@ -1682,37 +1712,37 @@
         "Payout bank account must be in your own legal name"
       ],
       "listings": {
-        "active": 1517,
-        "last_90d": 1645,
+        "active": 1574,
+        "last_90d": 1667,
         "first_seen": "2026-01-02",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-14"
       },
       "pay_observed_hourly_usd": {
         "median": 75,
         "p25": 50,
         "p75": 100,
-        "n": 1473
+        "n": 1467
       },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 269
+          "listings": 302
+        },
+        {
+          "domain": "Business",
+          "listings": 213
         },
         {
           "domain": "STEM",
           "listings": 210
         },
         {
-          "domain": "Generalist",
-          "listings": 192
-        },
-        {
-          "domain": "Business",
-          "listings": 188
-        },
-        {
           "domain": "Healthcare",
-          "listings": 143
+          "listings": 149
+        },
+        {
+          "domain": "Generalist",
+          "listings": 127
         }
       ],
       "trustpilot_organic": {
@@ -1780,29 +1810,29 @@
         "Signing up includes a profile confirmation step"
       ],
       "listings": {
-        "active": 489,
-        "last_90d": 508,
-        "first_seen": "2026-08-10",
-        "last_seen": "2026-10-26"
+        "active": 483,
+        "last_90d": 511,
+        "first_seen": "2026-06-08",
+        "last_seen": "2026-12-14"
       },
       "pay_observed_hourly_usd": {
-        "median": 22,
+        "median": 23,
         "p25": 20,
         "p75": 60,
-        "n": 47
+        "n": 43
       },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 243
+          "listings": 240
         },
         {
           "domain": "Software Engineering",
-          "listings": 77
+          "listings": 71
         },
         {
           "domain": "STEM",
-          "listings": 38
+          "listings": 43
         },
         {
           "domain": "Voice Acting",
@@ -1810,7 +1840,7 @@
         },
         {
           "domain": "Business",
-          "listings": 28
+          "listings": 26
         }
       ],
       "trustpilot_organic": null,
@@ -1869,37 +1899,37 @@
         "You sign a contractor agreement through Deel"
       ],
       "listings": {
-        "active": 351,
-        "last_90d": 958,
+        "active": 559,
+        "last_90d": 1196,
         "first_seen": "2026-01-03",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-17"
       },
       "pay_observed_hourly_usd": {
-        "median": 65,
-        "p25": 45,
-        "p75": 93,
-        "n": 342
+        "median": 78,
+        "p25": 40,
+        "p75": 110,
+        "n": 523
       },
       "top_domains": [
         {
           "domain": "Generalist",
-          "listings": 94
+          "listings": 167
         },
         {
           "domain": "Legal",
-          "listings": 54
+          "listings": 71
         },
         {
-          "domain": "Languages",
-          "listings": 48
+          "domain": "Healthcare",
+          "listings": 63
         },
         {
           "domain": "STEM",
-          "listings": 31
+          "listings": 62
         },
         {
-          "domain": "Software Engineering",
-          "listings": 30
+          "domain": "Languages",
+          "listings": 58
         }
       ],
       "trustpilot_organic": {
@@ -1974,13 +2004,26 @@
         "Pay is set per project"
       ],
       "listings": {
-        "active": 0,
-        "last_90d": 310,
+        "active": 194,
+        "last_90d": 1489,
         "first_seen": "2026-01-05",
-        "last_seen": "2026-09-25"
+        "last_seen": "2026-12-01"
       },
       "pay_observed_hourly_usd": null,
-      "top_domains": [],
+      "top_domains": [
+        {
+          "domain": "Generalist",
+          "listings": 112
+        },
+        {
+          "domain": "Languages",
+          "listings": 46
+        },
+        {
+          "domain": "Business",
+          "listings": 36
+        }
+      ],
       "trustpilot_organic": {
         "mean": 1.5,
         "ci95": [
@@ -2113,20 +2156,33 @@
         "You need an ID and phone number from your country of residence"
       ],
       "listings": {
-        "active": 9,
-        "last_90d": 28,
+        "active": 24,
+        "last_90d": 35,
         "first_seen": "2025-12-30",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-14"
       },
-      "pay_observed_hourly_usd": null,
+      "pay_observed_hourly_usd": {
+        "median": 25,
+        "p25": 15,
+        "p75": 26,
+        "n": 24
+      },
       "top_domains": [
         {
-          "domain": "Generalist",
-          "listings": 4
+          "domain": "Writing",
+          "listings": 18
         },
         {
           "domain": "Languages",
-          "listings": 4
+          "listings": 2
+        },
+        {
+          "domain": "Generalist",
+          "listings": 2
+        },
+        {
+          "domain": "Voice Acting",
+          "listings": 1
         },
         {
           "domain": "Software Engineering",
@@ -2479,16 +2535,16 @@
         "ID verification through Persona"
       ],
       "listings": {
-        "active": 32,
-        "last_90d": 41,
+        "active": 31,
+        "last_90d": 40,
         "first_seen": "2026-03-23",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-11-19"
       },
       "pay_observed_hourly_usd": {
-        "median": 58,
+        "median": 55,
         "p25": 50,
-        "p75": 76,
-        "n": 32
+        "p75": 78,
+        "n": 31
       },
       "top_domains": [
         {
@@ -2501,7 +2557,7 @@
         },
         {
           "domain": "Generalist",
-          "listings": 4
+          "listings": 3
         },
         {
           "domain": "Mathematics",
@@ -2703,33 +2759,33 @@
         "Work comes as email invitations to projects you're matched to"
       ],
       "listings": {
-        "active": 137,
-        "last_90d": 209,
-        "first_seen": "2026-01-19",
-        "last_seen": "2026-11-02"
+        "active": 109,
+        "last_90d": 109,
+        "first_seen": "2026-01-23",
+        "last_seen": "2026-12-14"
       },
       "pay_observed_hourly_usd": {
-        "median": 14,
+        "median": 16,
         "p25": 9,
-        "p75": 19,
-        "n": 92
+        "p75": 22,
+        "n": 64
       },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 79
+          "listings": 78
         },
         {
           "domain": "Generalist",
-          "listings": 38
-        },
-        {
-          "domain": "Data Science",
-          "listings": 10
+          "listings": 18
         },
         {
           "domain": "Legal",
-          "listings": 9
+          "listings": 7
+        },
+        {
+          "domain": "Data Science",
+          "listings": 5
         },
         {
           "domain": "Business",
@@ -2942,32 +2998,32 @@
         "Needs a Deel contract and ID verification before payment"
       ],
       "listings": {
-        "active": 265,
-        "last_90d": 296,
-        "first_seen": "2026-03-31",
-        "last_seen": "2026-11-02"
+        "active": 275,
+        "last_90d": 280,
+        "first_seen": "2026-02-09",
+        "last_seen": "2026-12-14"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
         {
-          "domain": "QA Testing",
-          "listings": 81
-        },
-        {
           "domain": "Languages",
-          "listings": 49
+          "listings": 101
         },
         {
           "domain": "Software Engineering",
-          "listings": 40
+          "listings": 39
         },
         {
           "domain": "STEM",
-          "listings": 24
+          "listings": 32
         },
         {
           "domain": "Generalist",
-          "listings": 23
+          "listings": 20
+        },
+        {
+          "domain": "Design",
+          "listings": 14
         }
       ],
       "trustpilot_organic": null,
@@ -3079,19 +3135,31 @@
         "Most listings are internships asking for a bachelor's or master's"
       ],
       "listings": {
-        "active": 2,
-        "last_90d": 24,
+        "active": 16,
+        "last_90d": 32,
         "first_seen": "2026-09-15",
-        "last_seen": "2026-10-22"
+        "last_seen": "2026-12-12"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
         {
-          "domain": "Writing",
+          "domain": "STEM",
+          "listings": 6
+        },
+        {
+          "domain": "Healthcare",
+          "listings": 2
+        },
+        {
+          "domain": "Legal",
           "listings": 1
         },
         {
-          "domain": "Generalist",
+          "domain": "Software Engineering",
+          "listings": 1
+        },
+        {
+          "domain": "Business",
           "listings": 1
         }
       ],
@@ -3133,21 +3201,21 @@
       "pros": [],
       "cons": [],
       "listings": {
-        "active": 202,
-        "last_90d": 202,
+        "active": 200,
+        "last_90d": 220,
         "first_seen": "2026-10-13",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-14"
       },
       "pay_observed_hourly_usd": {
         "median": 55,
         "p25": 40,
         "p75": 65,
-        "n": 57
+        "n": 56
       },
       "top_domains": [
         {
           "domain": "STEM",
-          "listings": 78
+          "listings": 80
         },
         {
           "domain": "Software Engineering",
@@ -3159,11 +3227,11 @@
         },
         {
           "domain": "Business",
-          "listings": 14
+          "listings": 13
         },
         {
           "domain": "Accounting",
-          "listings": 6
+          "listings": 7
         }
       ],
       "trustpilot_organic": null,
@@ -3335,9 +3403,9 @@
       ],
       "listings": {
         "active": 0,
-        "last_90d": 150,
+        "last_90d": 55,
         "first_seen": "2026-01-28",
-        "last_seen": "2026-09-29"
+        "last_seen": "2026-11-09"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [],
@@ -3399,37 +3467,37 @@
         "Payment arrives after the project is completed"
       ],
       "listings": {
-        "active": 38,
-        "last_90d": 44,
+        "active": 32,
+        "last_90d": 207,
         "first_seen": "2026-07-21",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-16"
       },
       "pay_observed_hourly_usd": {
-        "median": 85,
-        "p25": 40,
+        "median": 100,
+        "p25": 70,
         "p75": 100,
-        "n": 17
+        "n": 21
       },
       "top_domains": [
         {
-          "domain": "STEM",
-          "listings": 8
-        },
-        {
           "domain": "Generalist",
-          "listings": 7
+          "listings": 10
         },
         {
-          "domain": "Healthcare",
-          "listings": 6
+          "domain": "Business",
+          "listings": 5
         },
         {
           "domain": "Finance",
-          "listings": 4
+          "listings": 3
+        },
+        {
+          "domain": "Legal",
+          "listings": 3
         },
         {
           "domain": "Accounting",
-          "listings": 3
+          "listings": 2
         }
       ],
       "trustpilot_organic": {
@@ -3554,32 +3622,32 @@
         "As a contractor you handle your own taxes"
       ],
       "listings": {
-        "active": 378,
-        "last_90d": 493,
+        "active": 427,
+        "last_90d": 458,
         "first_seen": "2026-03-10",
-        "last_seen": "2026-11-01"
+        "last_seen": "2026-12-15"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
         {
           "domain": "Software Engineering",
-          "listings": 99
+          "listings": 115
         },
         {
           "domain": "Business",
-          "listings": 64
+          "listings": 82
         },
         {
           "domain": "Generalist",
-          "listings": 59
-        },
-        {
-          "domain": "STEM",
           "listings": 55
         },
         {
+          "domain": "STEM",
+          "listings": 47
+        },
+        {
           "domain": "Healthcare",
-          "listings": 15
+          "listings": 21
         }
       ],
       "trustpilot_organic": null,
@@ -3760,36 +3828,36 @@
         "Paid per approved task"
       ],
       "listings": {
-        "active": 10,
-        "last_90d": 18,
+        "active": 12,
+        "last_90d": 20,
         "first_seen": "2026-03-26",
-        "last_seen": "2026-11-02"
+        "last_seen": "2026-12-15"
       },
       "pay_observed_hourly_usd": {
-        "median": 53,
-        "p25": 33,
-        "p75": 62,
-        "n": 10
+        "median": 48,
+        "p25": 40,
+        "p75": 61,
+        "n": 12
       },
       "top_domains": [
         {
-          "domain": "Business",
-          "listings": 3
-        },
-        {
           "domain": "Software Engineering",
-          "listings": 3
+          "listings": 4
         },
         {
-          "domain": "Generalist",
+          "domain": "Business",
           "listings": 2
         },
         {
-          "domain": "Legal",
+          "domain": "STEM",
           "listings": 1
         },
         {
-          "domain": "Humanities",
+          "domain": "Design",
+          "listings": 1
+        },
+        {
+          "domain": "Legal",
           "listings": 1
         }
       ],

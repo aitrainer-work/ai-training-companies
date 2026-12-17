@@ -4,7 +4,7 @@
 
 60 companies that pay people to train and evaluate AI models: expert networks, crowdwork platforms and data vendors. One record per company, covering how it hires, how it pays, what work it offers and what its job listings pay.
 
-Version 2026.10, released 2026-11-02. Browse and filter it online: [AI training companies dataset on aitrainer.work](https://aitrainer.work/open-data/companies "AI training companies dataset: hiring, pay and work facts").
+Version 2026.12, released 2026-12-17. Browse and filter it online: [AI training companies dataset on aitrainer.work](https://aitrainer.work/open-data/companies "AI training companies dataset: hiring, pay and work facts").
 
 ## Files
 
@@ -68,7 +68,7 @@ Each record has two kinds of fields.
 | Headquarters | 16 |
 | Founding year | 14 |
 | Listing statistics | 26 |
-| Observed hourly pay (10+ listings) | 13 |
+| Observed hourly pay (10+ listings) | 16 |
 | Trustpilot organic rating (30+ organic reviews) | 9 |
 
 ## Limitations
@@ -84,7 +84,7 @@ A new release is published each month. Each release is archived on Zenodo as a n
 
 ## Citation
 
-> Romeo, P. (2026). *AI Training Companies Dataset* (version 2026.10). aitrainer.work. https://doi.org/10.5281/zenodo.23042850
+> Romeo, P. (2026). *AI Training Companies Dataset* (version 2026.12). aitrainer.work. https://doi.org/10.5281/zenodo.23042850
 
 GitHub's "Cite this repository" button reads `CITATION.cff`.
 

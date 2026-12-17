@@ -6,8 +6,8 @@ authors:
   - family-names: Romeo
     given-names: Pietro
     affiliation: aitrainer.work
-version: "2026.10"
-date-released: 2026-11-02
+version: "2026.12"
+date-released: 2026-12-17
 license: CC-BY-4.0
 url: "https://aitrainer.work/open-data/companies"
 repository: "https://github.com/aitrainer-work/ai-training-companies"
