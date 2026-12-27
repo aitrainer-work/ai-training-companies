@@ -100,4 +100,8 @@ aitrainer.work has referral agreements with some of the companies in this datase
 
 - [AI training job market statistics](https://aitrainer.work/open-data "Open data: AI training job market statistics"): pay, listing volume and hiring outcomes across the platforms aitrainer.work tracks.
 
+## Open roles by type of work
+
+[RLHF & AI Evaluation](https://aitrainer.work/jobs/rlhf-evaluation) · [AI Safety & Red Teaming](https://aitrainer.work/jobs/ai-safety-red-teaming) · [Data Annotation](https://aitrainer.work/jobs/data-annotation) · [Transcription & Speech Data](https://aitrainer.work/jobs/transcription) · [Video & Image Tasks](https://aitrainer.work/jobs/video-image-tasks) · [Data Recording & Labeling](https://aitrainer.work/jobs/data-recording-labeling) · [Linguistics & Translation](https://aitrainer.work/jobs/linguistics-translation) · [Agentic Tasks & RL Environments](https://aitrainer.work/jobs/agentic-rl-environments)
+
 Questions and corrections: research@aitrainer.work, or open an issue.
