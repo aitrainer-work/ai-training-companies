@@ -1,6 +1,12 @@
 {
-  "schema_version": "1.0",
-  "generated_at": "2026-12-17T06:00:27.229Z",
+  "schema_version": "1.1",
+  "version": "2026.12",
+  "generated_at": "2026-12-28T06:17:55.565Z",
+  "facts_checked": {
+    "first": "2026-09-28",
+    "last": "2026-12-28",
+    "median": "2026-09-28"
+  },
   "title": "AI training companies",
   "description": "Companies that pay people to train and evaluate AI models: who they are, how they hire, how they pay, and what their live listings pay. Curated fields are checked against each company's own pages; see sources per record.",
   "source_url": "https://aitrainer.work/open-data/companies",
@@ -11,12 +17,52 @@
     "attribution": "Data from aitrainer.work/open-data/companies, licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0)"
   },
   "notes": [
-    "Curated fields are null until checked against a primary source. Null means \"not yet verified\" or \"the company does not publish it\".",
+    "Curated fields are null until checked against a primary source. field_status says why a field is empty: \"not_published\" (we looked and the company does not state it) or \"unchecked\" (not yet read). \"verified\" fields list their source page in sources.",
+    "generated_at is when listing counts and observed pay were rebuilt (daily). Company facts are checked by hand; last_checked gives the date per record and facts_checked the range across the file.",
+    "Company names and logos belong to their owners. The CC BY 4.0 license covers the compiled data, not any trademark.",
     "status is \"closed\" when the company has said on its own site that it stopped the work, from status_since (the date we saw the notice). Closed records keep their last checked facts as history.",
     "pay_observed_hourly_usd uses live listings that state an hourly rate, counted as distinct rates (platform + title + rate). Our estimates, platform-wide pay-disclosure bands, \"up to\" ceilings and placeholder ranges are excluded. Shown only with 10+ distinct rates. Method: aitrainer.work/pay-methodology.",
     "trustpilot_organic is the mean rating of organic (not company-invited) Trustpilot reviews from the aitrainer.work Trustpilot study (doi.org/10.5281/zenodo.23018069), only for platforms with 30+ organic reviews. It is not Trustpilot's TrustScore."
   ],
-  "count": 60,
+  "changelog": [
+    {
+      "date": "2026-12-28",
+      "text": "Ethos is now listed as Begun, the name the company took on November 24, 2026. Its id stays \"ethos\", so older copies of the file still join."
+    },
+    {
+      "date": "2026-12-28",
+      "text": "Alpheva, Applied Work and Improv Arena were added. AnyoneAI, Babel Audio, Hashlist, Perle and Respondent, which had listing figures only, now carry checked facts."
+    },
+    {
+      "date": "2026-12-28",
+      "text": "316 facts across 23 companies with open listings were read again on the companies' own pages. Terac's stated pay changed from $24 to $40 an hour to $120 to $150, the roles its homepage now features. Mercor's $109 average rate was removed because its homepage could not be read again. RWS's pages could not be opened, so its facts keep their September dates."
+    },
+    {
+      "date": "2026-12-28",
+      "text": "New in the file: field_status says whether an empty field is unpublished or unchecked, facts_checked gives the range of check dates, and the CSV has a sources column."
+    },
+    {
+      "date": "2026-10-26",
+      "text": "Median pay in open listings no longer counts platform-wide pay bands. Meridial had shown $8 an hour from 489 such rows."
+    },
+    {
+      "date": "2026-10-15",
+      "text": "AuraOne was added."
+    },
+    {
+      "date": "2026-10-12",
+      "text": "Stellar AI was marked closed, after its homepage announced the closure. Its record stays in the file."
+    },
+    {
+      "date": "2026-09-29",
+      "text": "Trustpilot ratings were replaced with the average of reviews the company did not invite. TaskVerse was removed after its program ended."
+    },
+    {
+      "date": "2026-09-30",
+      "text": "First release, on Zenodo, GitHub and Hugging Face."
+    }
+  ],
+  "count": 63,
   "companies": [
     {
       "id": "afterquery",
@@ -27,7 +73,7 @@
       "operator": null,
       "hq": "San Francisco, CA",
       "hq_country": "US",
-      "founded": null,
+      "founded": 2025,
       "headcount": "51-200",
       "work_types": [
         "expert_data",
@@ -58,21 +104,21 @@
         "Stripe is the only payout method, and the first payout has a 7-day hold"
       ],
       "listings": {
-        "active": 274,
-        "last_90d": 275,
+        "active": 304,
+        "last_90d": 305,
         "first_seen": "2026-06-08",
-        "last_seen": "2026-12-14"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
-        "median": 83,
-        "p25": 63,
+        "median": 88,
+        "p25": 70,
         "p75": 115,
-        "n": 217
+        "n": 241
       },
       "top_domains": [
         {
           "domain": "STEM",
-          "listings": 53
+          "listings": 60
         },
         {
           "domain": "Languages",
@@ -80,23 +126,24 @@
         },
         {
           "domain": "Business",
-          "listings": 28
+          "listings": 29
         },
         {
           "domain": "Healthcare",
-          "listings": 28
+          "listings": 29
         },
         {
-          "domain": "Generalist",
-          "listings": 22
+          "domain": "Software Engineering",
+          "listings": 26
         }
       ],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/afterquery",
       "sources": {
-        "website": "https://afterquery.com",
+        "website": "https://www.afterquery.com/",
         "hq": "https://afterquery.com/careers",
         "hq_country": "https://afterquery.com/careers",
+        "founded": "https://dealroom.co/news/127302-afterquery-hits-100m-run-rate-as-it-reveals-30m-series-a-backed-by-ai-la/",
         "headcount": "https://www.linkedin.com/company/afterquery/",
         "work_types": "https://www.afterquery.com/",
         "classification": "https://docs.afterquery.com/articles/about/contract-work",
@@ -108,7 +155,25 @@
         "pros": "https://docs.afterquery.com/articles/payments-taxes/payment-setup",
         "cons": "https://docs.afterquery.com/articles/onboarding/assessments"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "aligned-labs",
@@ -161,6 +226,24 @@
         "pros": "https://alignedhq.ai/for-experts",
         "cons": "https://alignedhq.ai/about"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -212,39 +295,13 @@
         "Every project starts with a calibration phase where sample work is reviewed"
       ],
       "listings": {
-        "active": 270,
-        "last_90d": 382,
+        "active": 0,
+        "last_90d": 395,
         "first_seen": "2026-03-24",
         "last_seen": "2026-11-19"
       },
-      "pay_observed_hourly_usd": {
-        "median": 48,
-        "p25": 25,
-        "p75": 80,
-        "n": 270
-      },
-      "top_domains": [
-        {
-          "domain": "Languages",
-          "listings": 62
-        },
-        {
-          "domain": "Software Engineering",
-          "listings": 47
-        },
-        {
-          "domain": "Generalist",
-          "listings": 39
-        },
-        {
-          "domain": "STEM",
-          "listings": 24
-        },
-        {
-          "domain": "Business",
-          "listings": 20
-        }
-      ],
+      "pay_observed_hourly_usd": null,
+      "top_domains": [],
       "trustpilot_organic": {
         "mean": 4.61,
         "ci95": [
@@ -271,6 +328,24 @@
         "description": "https://www.alignerr.com/faqs",
         "pros": "https://www.alignerr.com/faqs",
         "cons": "https://www.alignerr.com/faqs"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -335,6 +410,24 @@
         "pros": "https://crowdgen.com/",
         "cons": "https://crowdgen.com/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -385,6 +478,24 @@
         "description": "https://www.atlascapture.io/",
         "pros": "https://www.atlascapture.io/",
         "cons": "https://www.atlascapture.io/"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -445,6 +556,24 @@
         "pros": "https://auraone.ai/public/ai-labs/jobs",
         "cons": "https://auraone.ai/public/ai-labs/jobs"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-10-15"
     },
     {
@@ -452,38 +581,54 @@
       "name": "Babel Audio",
       "status": "active",
       "status_since": null,
-      "website": "https://dashboard.babel.audio",
-      "operator": null,
-      "hq": null,
-      "hq_country": null,
+      "website": "https://babel.audio",
+      "operator": "David AI Labs, Inc.",
+      "hq": "San Francisco, CA, United States",
+      "hq_country": "US",
       "founded": null,
       "headcount": null,
-      "work_types": [],
-      "classification": null,
-      "payout_frequency": null,
-      "payment_methods": [],
-      "eligible_countries": null,
-      "hiring_steps": [],
+      "work_types": [
+        "audio_speech",
+        "data_collection",
+        "data_labeling"
+      ],
+      "classification": "contractor",
+      "payout_frequency": "weekly",
+      "payment_methods": [
+        "paypal",
+        "bank_transfer"
+      ],
+      "eligible_countries": "Contributors in over 60 countries; some roles limited to the US and Canada",
+      "hiring_steps": [
+        "application"
+      ],
       "stated_pay": null,
-      "description": null,
-      "pros": [],
-      "cons": [],
+      "description": "Babel Audio, run by David AI Labs in San Francisco, pays people to record conversations and to do other audio tasks that become AI training data licensed to AI companies. It lists work in more than 20 languages and pays weekly by PayPal, Venmo or bank transfer.",
+      "pros": [
+        "Weekly payouts with no minimum and no fees",
+        "Work available in more than 20 languages",
+        "Application takes under 10 minutes, no resume"
+      ],
+      "cons": [
+        "Pay is per audio hour, with the rate set by project and country",
+        "Some roles are limited to US and Canada residents"
+      ],
       "listings": {
-        "active": 70,
-        "last_90d": 72,
+        "active": 71,
+        "last_90d": 73,
         "first_seen": "2026-10-14",
-        "last_seen": "2026-12-16"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
-        "median": 18,
+        "median": 15,
         "p25": 7,
         "p75": 18,
-        "n": 23
+        "n": 24
       },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 47
+          "listings": 48
         },
         {
           "domain": "Voice Acting",
@@ -497,9 +642,39 @@
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/babel-audio",
       "sources": {
-        "website": "https://dashboard.babel.audio/jobs"
+        "website": "https://babel.audio/",
+        "operator": "https://babel.audio/terms-of-use",
+        "hq": "https://babel.audio/",
+        "hq_country": "https://babel.audio/",
+        "work_types": "https://babel.audio/trust",
+        "classification": "https://babel.audio/terms-of-use",
+        "payout_frequency": "https://babel.audio/trust",
+        "payment_methods": "https://babel.audio/",
+        "eligible_countries": "https://babel.audio/trust",
+        "hiring_steps": "https://www.babel.audio/jobs/english_video_conversation_partners",
+        "description": "https://babel.audio/trust",
+        "pros": "https://babel.audio/trust",
+        "cons": "https://www.babel.audio/jobs/english_video_conversation_partners"
       },
-      "last_checked": "2026-10-14"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "unchecked",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "unchecked",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "perle",
@@ -507,21 +682,32 @@
       "status": "active",
       "status_since": null,
       "website": "https://www.perle.ai",
-      "operator": null,
+      "operator": "Perle, Inc.",
       "hq": null,
       "hq_country": null,
-      "founded": null,
+      "founded": 2024,
       "headcount": null,
-      "work_types": [],
-      "classification": null,
+      "work_types": [
+        "audio_speech",
+        "expert_data",
+        "model_evaluation",
+        "data_collection"
+      ],
+      "classification": "both",
       "payout_frequency": null,
       "payment_methods": [],
-      "eligible_countries": null,
+      "eligible_countries": "Experts in 70 countries; some roles are limited by country or language",
       "hiring_steps": [],
       "stated_pay": null,
-      "description": null,
-      "pros": [],
-      "cons": [],
+      "description": "Perle supplies training data, robotics data and expert evaluators to AI teams. Founded in 2024, it recruits doctors, lawyers, engineers and linguists, who submit credentials and a work sample and then take a paid trial in their field.",
+      "pros": [
+        "A human reviews every application",
+        "The domain trial is paid",
+        "Experts can decline projects"
+      ],
+      "cons": [
+        "Projects are routed by expertise and availability"
+      ],
       "listings": {
         "active": 0,
         "last_90d": 52,
@@ -533,9 +719,35 @@
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/perle",
       "sources": {
-        "website": "https://www.perle.ai/experts/"
+        "website": "https://www.perle.ai/",
+        "operator": "https://www.perle.ai/terms/",
+        "founded": "https://www.perle.ai/resources/perle-celebrates-its-one-year-anniversary/",
+        "work_types": "https://www.perle.ai/",
+        "classification": "https://www.perle.ai/experts/",
+        "eligible_countries": "https://www.perle.ai/experts/",
+        "description": "https://www.perle.ai/experts/",
+        "pros": "https://www.perle.ai/experts/",
+        "cons": "https://www.perle.ai/experts/"
       },
-      "last_checked": "2026-10-15"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "unchecked",
+        "stated_pay": "unchecked",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "hashlist",
@@ -548,27 +760,35 @@
       "hq_country": null,
       "founded": null,
       "headcount": null,
-      "work_types": [],
+      "work_types": [
+        "model_evaluation",
+        "expert_data",
+        "coding"
+      ],
       "classification": null,
       "payout_frequency": null,
       "payment_methods": [],
       "eligible_countries": null,
       "hiring_steps": [],
       "stated_pay": null,
-      "description": null,
-      "pros": [],
+      "description": "Hashlist is a Helsinki company that builds custom evaluations and datasets for embedded engineering. On its Data Operations Platform, contractors write tasks from their own engineering work against open briefs and are paid for each task a reviewer accepts.",
+      "pros": [
+        "Each open brief states what it pays",
+        "Tasks sent back can be fixed and resubmitted",
+        "Withdrawals to PayPal or an IBAN account"
+      ],
       "cons": [],
       "listings": {
-        "active": 18,
+        "active": 16,
         "last_90d": 27,
         "first_seen": "2026-10-18",
-        "last_seen": "2026-12-16"
+        "last_seen": "2026-12-27"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
         {
           "domain": "Software Engineering",
-          "listings": 13
+          "listings": 11
         },
         {
           "domain": "STEM",
@@ -582,9 +802,30 @@
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/hashlist",
       "sources": {
-        "website": "https://hashlist.com/"
+        "website": "https://hashlist.com/",
+        "work_types": "https://hashlist.com/get-started",
+        "description": "https://dop.hashlist.com/docs/getting-started/index.html",
+        "pros": "https://dop.hashlist.com/start"
       },
-      "last_checked": "2026-10-18"
+      "field_status": {
+        "website": "verified",
+        "operator": "unchecked",
+        "hq": "unchecked",
+        "hq_country": "unchecked",
+        "founded": "not_published",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "unchecked",
+        "payout_frequency": "unchecked",
+        "payment_methods": "unchecked",
+        "eligible_countries": "unchecked",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "unchecked"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "respondent",
@@ -592,27 +833,47 @@
       "status": "active",
       "status_since": null,
       "website": "https://www.respondent.io",
-      "operator": null,
+      "operator": "Respondent, Inc.",
       "hq": null,
       "hq_country": null,
       "founded": 2016,
       "headcount": null,
-      "work_types": [],
-      "classification": null,
-      "payout_frequency": null,
+      "work_types": [
+        "research_studies",
+        "model_evaluation",
+        "red_teaming"
+      ],
+      "classification": "contractor",
+      "payout_frequency": "per_task",
       "payment_methods": [
         "gift_card"
       ],
-      "eligible_countries": null,
-      "hiring_steps": [],
-      "stated_pay": null,
-      "description": null,
-      "pros": [],
-      "cons": [],
+      "eligible_countries": "Members in 150+ countries; age 18+; payout options vary by country",
+      "hiring_steps": [
+        "application",
+        "id_verification"
+      ],
+      "stated_pay": {
+        "min": 50,
+        "max": 400,
+        "unit": "per_task",
+        "currency": "USD",
+        "note": "Per study. Most sessions $50-250; senior B2B roles $400+. Help center states a 5% fee, $1 minimum."
+      },
+      "description": "Respondent is a research recruiting marketplace where people are paid to join interviews, focus groups, surveys, usability tests and diary studies. Each study has screening questions. It also offers human data for AI training and evaluation. Payment comes through Tremendous.",
+      "pros": [
+        "Most sessions pay $50-250",
+        "Senior B2B roles regularly pay $400 or more"
+      ],
+      "cons": [
+        "A 5% fee ($1 minimum) comes off each incentive",
+        "Each study screens applicants before inviting them",
+        "Payment can take 7-10 business days"
+      ],
       "listings": {
         "active": 0,
-        "last_90d": 16,
-        "first_seen": "2026-11-12",
+        "last_90d": 22,
+        "first_seen": "2026-10-22",
         "last_seen": "2026-11-12"
       },
       "pay_observed_hourly_usd": null,
@@ -621,10 +882,38 @@
       "profile_url": "https://aitrainer.work/platforms/respondent",
       "sources": {
         "website": "https://www.respondent.io/participants",
-        "founded": "https://www.cbinsights.com/company/respondent",
-        "payment_methods": "https://help.respondent.io/en/articles/12552519-getting-paid-on-respondent-timeline-currencies-how-to-redeem"
+        "operator": "https://www.respondent.io/participant-terms-conditions",
+        "founded": "https://www.respondent.io/blog/how-we-solve-the-user-research-industrys-trust-issues",
+        "work_types": "https://www.respondent.io/llms.txt",
+        "classification": "https://www.respondent.io/participant-terms-conditions",
+        "payout_frequency": "https://help.respondent.io/en/articles/12552519-participant-incentive-payments-getting-paid-on-respondent-timelines-currencies-how-to-redeem",
+        "payment_methods": "https://help.respondent.io/en/articles/12552519-participant-incentive-payments-getting-paid-on-respondent-timelines-currencies-how-to-redeem",
+        "eligible_countries": "https://www.respondent.io/participants",
+        "hiring_steps": "https://www.respondent.io/participants",
+        "stated_pay": "https://www.respondent.io/participants",
+        "description": "https://www.respondent.io/participants",
+        "pros": "https://www.respondent.io/participants",
+        "cons": "https://help.respondent.io/en/articles/12552519-participant-incentive-payments-getting-paid-on-respondent-timelines-currencies-how-to-redeem"
       },
-      "last_checked": "2026-10-22"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "blend-localization",
@@ -675,7 +964,25 @@
         "pros": "https://freelancers.getblend.com/",
         "cons": "https://freelancers.getblend.com/"
       },
-      "last_checked": "2026-09-28"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "not_published",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-09-29"
     },
     {
       "id": "claru",
@@ -709,25 +1016,25 @@
         "application"
       ],
       "stated_pay": {
-        "min": 5,
+        "min": 15,
         "max": 100,
         "unit": "per_hour",
         "currency": "USD"
       },
-      "description": "Claru is Reka AI's data brand for physical and frontier AI. Contributors film first-person video of everyday tasks with gear Claru ships them, or do remote RLHF, annotation, code review and red teaming. Every listing shows its hourly rate in USD.",
+      "description": "Claru is Reka AI's training data platform for physical and frontier AI. Contributors record video or gameplay, or do remote RLHF, data labeling, vision annotation, code review and red teaming. Job listings show hourly rates in USD.",
       "pros": [
         "Every listing shows its hourly rate in USD",
-        "Paid bi-weekly via Wise, Payoneer or bank transfer",
-        "Applications are reviewed within 3-5 business days"
+        "Roles are remote and contractor-based",
+        "Says it has 34,000+ contributors across 70+ countries"
       ],
       "cons": [
-        "Capture pay is set by region, from $5/hr in Asia to $15/hr in the US",
-        "Capture roles pay for accepted footage only",
-        "Camera equipment ships to you and goes back when the engagement ends"
+        "Payment depends on your work being accepted",
+        "Payment can take up to 60 days from acceptance under the agreement",
+        "The agreement says you provide your own equipment"
       ],
       "listings": {
         "active": 20,
-        "last_90d": 20,
+        "last_90d": 60,
         "first_seen": "2026-09-20",
         "last_seen": "2026-12-16"
       },
@@ -740,7 +1047,7 @@
       "top_domains": [
         {
           "domain": "Generalist",
-          "listings": 14
+          "listings": 13
         },
         {
           "domain": "Software Engineering",
@@ -763,21 +1070,39 @@
       "profile_url": "https://aitrainer.work/platforms/claru",
       "sources": {
         "website": "https://claru.ai",
-        "operator": "https://claru.ai/jobs",
+        "operator": "https://claru.ai/terms",
         "founded": "https://claru.ai/jobs",
         "headcount": "https://www.linkedin.com/company/claru-ai/",
         "work_types": "https://claru.ai/jobs",
-        "classification": "https://claru.ai/jobs",
+        "classification": "https://claru.ai/annotator-agreement",
         "payout_frequency": "https://claru.ai/jobs",
         "payment_methods": "https://claru.ai/jobs",
-        "eligible_countries": "https://claru.ai/jobs",
-        "hiring_steps": "https://claru.ai/jobs",
+        "eligible_countries": "https://claru.ai/jobs/game-data-collector",
+        "hiring_steps": "https://claru.ai/jobs/game-annotator",
         "stated_pay": "https://claru.ai/jobs",
-        "description": "https://claru.ai/jobs",
+        "description": "https://claru.ai/about",
         "pros": "https://claru.ai/jobs",
-        "cons": "https://claru.ai/jobs"
+        "cons": "https://claru.ai/annotator-agreement"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "clickworker",
@@ -839,6 +1164,24 @@
         "pros": "https://support-workplace.clickworker.com/support/solutions/articles/80000672350-what-payment-options-do-i-have-",
         "cons": "https://support-workplace.clickworker.com/support/solutions/articles/80000672350-what-payment-options-do-i-have-"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -897,6 +1240,24 @@
         "pros": "https://www.cloudfactory.com/careers/data-specialist",
         "cons": "https://www.cloudfactory.com/careers/data-specialist"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -948,6 +1309,24 @@
         "pros": "https://www.cntxt.tech/career",
         "cons": "https://www.cntxt.tech/career"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -956,7 +1335,7 @@
       "status": "active",
       "status_since": null,
       "website": "https://dataannotation.tech",
-      "operator": "Surge AI",
+      "operator": "Surge Labs, Inc.",
       "hq": null,
       "hq_country": null,
       "founded": null,
@@ -987,21 +1366,42 @@
       "description": "DataAnnotation pays remote contractors to rank AI responses, check facts, label data and review subject-specific content. You get in by passing a one-hour Starter Assessment, and the FAQ says it pays through PayPal within a few days of a withdrawal request.",
       "pros": [
         "Pay is sent via PayPal within a few days of each withdrawal request",
-        "Work on your own schedule with no long-term commitment",
-        "Coding and STEM projects are listed at $50-$100+/hr"
+        "Work on your own schedule with no minimum hours",
+        "Coding projects are listed at $40-$150+/hr and STEM at $40-$125+/hr"
       ],
       "cons": [
         "The Starter Assessment can only be taken once, with no retakes",
         "The FAQ doesn't list which countries are eligible"
       ],
       "listings": {
-        "active": 0,
-        "last_90d": 0,
+        "active": 157,
+        "last_90d": 157,
         "first_seen": "2026-08-10",
-        "last_seen": "2026-08-10"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": null,
-      "top_domains": [],
+      "top_domains": [
+        {
+          "domain": "Languages",
+          "listings": 44
+        },
+        {
+          "domain": "STEM",
+          "listings": 33
+        },
+        {
+          "domain": "Healthcare",
+          "listings": 25
+        },
+        {
+          "domain": "Finance",
+          "listings": 17
+        },
+        {
+          "domain": "Software Engineering",
+          "listings": 16
+        }
+      ],
       "trustpilot_organic": {
         "mean": 2.21,
         "ci95": [
@@ -1016,7 +1416,7 @@
       "profile_url": "https://aitrainer.work/platforms/dataannotation-tech",
       "sources": {
         "website": "https://dataannotation.tech",
-        "operator": "https://surgehq.ai/consultant-network",
+        "operator": "https://app.dataannotation.tech/terms-of-use",
         "headcount": "https://www.linkedin.com/company/dataannotationtech/",
         "work_types": "https://dataannotation.tech",
         "classification": "https://dataannotation.tech",
@@ -1028,7 +1428,25 @@
         "pros": "https://www.dataannotation.tech/faqs",
         "cons": "https://www.dataannotation.tech/faqs"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "datamundi",
@@ -1082,18 +1500,36 @@
         "pros": "https://datamundi.ai/community/",
         "cons": "https://datamundi.ai/community/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
       "id": "ethos",
-      "name": "Ethos",
+      "name": "Begun",
       "status": "active",
       "status_since": null,
-      "website": "https://www.askethos.com",
-      "operator": null,
+      "website": "https://begun.com",
+      "operator": "Begun Limited (formerly Ethos Artificial Intelligence Limited)",
       "hq": "London, UK",
       "hq_country": "GB",
-      "founded": null,
+      "founded": 2024,
       "headcount": "2-10",
       "work_types": [
         "expert_data",
@@ -1102,56 +1538,65 @@
       ],
       "classification": "contractor",
       "payout_frequency": "varies",
-      "payment_methods": [],
-      "eligible_countries": null,
+      "payment_methods": [
+        "wise",
+        "bank_transfer"
+      ],
+      "eligible_countries": "Open worldwide, age 18+; Begun decides which countries it can pay",
       "hiring_steps": [
         "application",
         "ai_interview",
         "id_verification"
       ],
-      "stated_pay": null,
-      "description": "Ethos is an expert network run by Ethos Artificial Intelligence Limited in London. Its remote roles include creating and evaluating AI-generated work to help train an AI lab's language model, alongside paid consulting, advisory calls and market research.",
+      "stated_pay": {
+        "min": 100,
+        "max": 400,
+        "unit": "per_hour",
+        "currency": "USD",
+        "note": "Examples the company shows (AI training $100/hr, expert calls and studies $400/hr); part-time roles example $1,800 a day. Not a guaranteed rate."
+      },
+      "description": "Begun, called Ethos until November 24, 2026, is a London company that matches experts with paid work: training and grading AI, expert calls and studies, and part-time or full-time roles.",
       "pros": [
-        "Free for experts to use",
-        "Featured opportunities list an hourly rate, e.g. $70/hr up to $1.4k/week",
-        "Rate and payment method are confirmed in writing before each project"
+        "No minimum hours or fixed schedule",
+        "Rate and payment method are confirmed in writing before each project",
+        "Open to professionals around the world"
       ],
       "cons": [
-        "Ethos can require a third-party identity check before paying you",
-        "You can't take projects about an employer you worked for in the last six months"
+        "Begun can require identity verification before paying you",
+        "No projects about an employer you worked for in the last six months"
       ],
       "listings": {
-        "active": 1016,
-        "last_90d": 1071,
+        "active": 368,
+        "last_90d": 1089,
         "first_seen": "2026-03-23",
-        "last_seen": "2026-12-16"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
         "median": 80,
-        "p25": 70,
+        "p25": 20,
         "p75": 100,
-        "n": 1006
+        "n": 359
       },
       "top_domains": [
         {
           "domain": "Business",
-          "listings": 452
-        },
-        {
-          "domain": "Finance",
-          "listings": 123
-        },
-        {
-          "domain": "Generalist",
-          "listings": 109
+          "listings": 118
         },
         {
           "domain": "Languages",
-          "listings": 102
+          "listings": 100
+        },
+        {
+          "domain": "Finance",
+          "listings": 42
         },
         {
           "domain": "Software Engineering",
-          "listings": 38
+          "listings": 23
+        },
+        {
+          "domain": "Humanities",
+          "listings": 17
         }
       ],
       "trustpilot_organic": {
@@ -1165,22 +1610,44 @@
         "collected": "2026-09-25",
         "source": "https://doi.org/10.5281/zenodo.23018069"
       },
-      "profile_url": "https://aitrainer.work/platforms/ethos",
+      "profile_url": "https://aitrainer.work/platforms/begun",
       "sources": {
-        "website": "https://agent.askethos.com/",
-        "operator": "https://agent.askethos.com/expert-terms",
-        "hq": "https://agent.askethos.com/expert-terms",
-        "hq_country": "https://agent.askethos.com/expert-terms",
+        "website": "https://app.begun.com/news/begun",
+        "operator": "https://begun.com/expert-terms",
+        "hq": "https://begun.com/support",
+        "hq_country": "https://begun.com/support",
+        "founded": "https://find-and-update.company-information.service.gov.uk/company/15769231",
         "headcount": "https://www.linkedin.com/company/askethos/",
-        "work_types": "https://www.linkedin.com/jobs/view/4455142436/",
-        "classification": "https://agent.askethos.com/expert-terms",
-        "payout_frequency": "https://agent.askethos.com/expert-terms",
-        "hiring_steps": "https://aitrainer.work/guides/ethos-ai-interview-guide",
-        "description": "https://www.linkedin.com/jobs/view/4455142436/",
-        "pros": "https://agent.askethos.com/expert-terms",
-        "cons": "https://agent.askethos.com/expert-terms"
+        "work_types": "https://app.begun.com/news/begun",
+        "classification": "https://begun.com/expert-terms",
+        "payout_frequency": "https://begun.com/expert-terms",
+        "payment_methods": "https://begun.com/privacy",
+        "eligible_countries": "https://begun.com/experts",
+        "hiring_steps": "https://begun.com/expert-terms",
+        "stated_pay": "https://begun.com/experts",
+        "description": "https://app.begun.com/news/begun",
+        "pros": "https://begun.com/experts",
+        "cons": "https://begun.com/expert-terms"
       },
-      "last_checked": "2026-10-02"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "handshake",
@@ -1226,39 +1693,13 @@
         "Identity verification and a background check are part of onboarding"
       ],
       "listings": {
-        "active": 184,
-        "last_90d": 255,
+        "active": 0,
+        "last_90d": 252,
         "first_seen": "2026-01-01",
         "last_seen": "2026-11-19"
       },
-      "pay_observed_hourly_usd": {
-        "median": 85,
-        "p25": 75,
-        "p75": 120,
-        "n": 184
-      },
-      "top_domains": [
-        {
-          "domain": "STEM",
-          "listings": 60
-        },
-        {
-          "domain": "Generalist",
-          "listings": 30
-        },
-        {
-          "domain": "Business",
-          "listings": 26
-        },
-        {
-          "domain": "Healthcare",
-          "listings": 12
-        },
-        {
-          "domain": "Legal",
-          "listings": 8
-        }
-      ],
+      "pay_observed_hourly_usd": null,
+      "top_domains": [],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/handshake",
       "sources": {
@@ -1273,6 +1714,24 @@
         "description": "https://joinhandshake.com/ai",
         "pros": "https://joinhandshake.com/ai",
         "cons": "https://joinhandshake.com/ai"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -1315,9 +1774,9 @@
       ],
       "listings": {
         "active": 0,
-        "last_90d": 28,
+        "last_90d": 0,
         "first_seen": "2026-08-21",
-        "last_seen": "2026-11-23"
+        "last_seen": "2026-08-21"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [],
@@ -1336,6 +1795,24 @@
         "pros": "https://join-scholars.imerit.net/",
         "cons": "https://join-scholars.imerit.net/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -1344,10 +1821,10 @@
       "status": "active",
       "status_since": null,
       "website": "https://www.innodata.com",
-      "operator": null,
+      "operator": "Innodata Inc.",
       "hq": "Ridgefield Park, NJ",
       "hq_country": "US",
-      "founded": null,
+      "founded": 1988,
       "headcount": "5001-10000",
       "work_types": [
         "data_collection",
@@ -1373,52 +1850,72 @@
         "No pay rates published on the careers homepage"
       ],
       "listings": {
-        "active": 92,
-        "last_90d": 92,
+        "active": 113,
+        "last_90d": 137,
         "first_seen": "2026-04-17",
-        "last_seen": "2026-12-14"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
-        "median": 15,
+        "median": 18,
         "p25": 15,
         "p75": 25,
-        "n": 31
+        "n": 43
       },
       "top_domains": [
         {
           "domain": "Generalist",
-          "listings": 72
+          "listings": 90
         },
         {
           "domain": "Data Science",
           "listings": 15
         },
         {
-          "domain": "Software Engineering",
+          "domain": "Business",
           "listings": 2
         },
         {
-          "domain": "Business",
-          "listings": 1
+          "domain": "STEM",
+          "listings": 2
         },
         {
-          "domain": "Languages",
-          "listings": 1
+          "domain": "Software Engineering",
+          "listings": 2
         }
       ],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/innodata",
       "sources": {
         "website": "https://www.innodata.com",
+        "operator": "https://www.innodata.com/privacy-policy/",
         "hq": "https://www.innodata.com",
         "hq_country": "https://www.innodata.com",
+        "founded": "https://www.sec.gov/Archives/edgar/data/903651/000141057825000194/inod-20241231x10k.htm",
         "headcount": "https://www.linkedin.com/company/innodata-inc-/",
         "work_types": "https://www.innodata.com",
         "description": "https://www.innodata.com",
         "pros": "https://www.innodata.com",
         "cons": "https://innodatacareers.com/"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "invisible-technologies",
@@ -1463,6 +1960,24 @@
         "description": "https://invisibletech.ai/",
         "pros": "https://invisibletech.ai/",
         "cons": "https://invisibletech.ai/join-us"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -1509,6 +2024,24 @@
         "description": "https://www.labela.ai/",
         "pros": "https://www.labela.ai/",
         "cons": "https://www.labela.ai/terms"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -1561,6 +2094,24 @@
         "description": "https://horizon.lilt.com",
         "pros": "https://horizon.lilt.com",
         "cons": "https://horizon.lilt.com"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -1616,6 +2167,24 @@
         "pros": "https://ai-opportunities.lionbridge.com/",
         "cons": "https://ai-opportunities.lionbridge.com/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -1669,6 +2238,24 @@
         "pros": "https://www.luel.ai/contribute",
         "cons": "https://www.luel.ai/contribute"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "not_published",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -1677,10 +2264,10 @@
       "status": "active",
       "status_since": null,
       "website": "https://mercor.com",
-      "operator": null,
+      "operator": "Mercor.io Corporation",
       "hq": "San Francisco, CA",
       "hq_country": "US",
-      "founded": null,
+      "founded": 2023,
       "headcount": "201-500",
       "work_types": [
         "expert_data",
@@ -1700,49 +2287,49 @@
         "id_verification"
       ],
       "stated_pay": null,
-      "description": "Mercor hires professionals as contractors to train and evaluate AI models in fields like law, medicine and finance. Applicants do an AI interview and a one-time Persona ID check, and pay lands every Wednesday via Stripe or Wise.",
+      "description": "Mercor hires professionals as contractors to train and evaluate AI models in fields like law, medicine and finance. Applicants do an AI interview and a Persona ID check, usually repeated for each new offer, and pay lands every Wednesday via Stripe or Wise.",
       "pros": [
         "Paid every Wednesday for the previous work week",
-        "Homepage states an average contracted rate of $109/hr",
+        "Standard Stripe payouts are free",
         "Stripe Instant Payout gets funds to your bank in about 30 minutes for a 1% fee"
       ],
       "cons": [
         "Includes an AI interview",
-        "Identity is verified once through Persona",
+        "Persona ID verification is usually repeated for each new offer",
         "Payout bank account must be in your own legal name"
       ],
       "listings": {
-        "active": 1574,
-        "last_90d": 1667,
+        "active": 1616,
+        "last_90d": 1700,
         "first_seen": "2026-01-02",
-        "last_seen": "2026-12-14"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
-        "median": 75,
+        "median": 78,
         "p25": 50,
         "p75": 100,
-        "n": 1467
+        "n": 1507
       },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 302
-        },
-        {
-          "domain": "Business",
-          "listings": 213
+          "listings": 303
         },
         {
           "domain": "STEM",
-          "listings": 210
+          "listings": 219
+        },
+        {
+          "domain": "Business",
+          "listings": 218
         },
         {
           "domain": "Healthcare",
-          "listings": 149
+          "listings": 137
         },
         {
-          "domain": "Generalist",
-          "listings": 127
+          "domain": "Software Engineering",
+          "listings": 135
         }
       ],
       "trustpilot_organic": {
@@ -1759,8 +2346,10 @@
       "profile_url": "https://aitrainer.work/platforms/mercor",
       "sources": {
         "website": "https://mercor.com",
-        "hq": "https://mercor.com",
-        "hq_country": "https://mercor.com",
+        "operator": "https://talent.docs.mercor.com/support/legal",
+        "hq": "https://talent.docs.mercor.com/support/legal",
+        "hq_country": "https://talent.docs.mercor.com/support/legal",
+        "founded": "https://techcrunch.com/2025/02/20/mercor-an-ai-recruiting-startup-founded-by-21-year-olds-raises-100m-at-2b-valuation/",
         "headcount": "https://www.linkedin.com/company/mercor-ai/",
         "work_types": "https://mercor.com",
         "classification": "https://talent.docs.mercor.com/how-to/payments.md",
@@ -1768,11 +2357,29 @@
         "payment_methods": "https://talent.docs.mercor.com/how-to/payments.md",
         "eligible_countries": "https://talent.docs.mercor.com/policies/supported-countries.md",
         "hiring_steps": "https://talent.docs.mercor.com/llms.txt",
-        "description": "https://talent.docs.mercor.com/how-to/payments.md",
+        "description": "https://talent.docs.mercor.com/how-to/id-verification.md",
         "pros": "https://talent.docs.mercor.com/how-to/payments.md",
-        "cons": "https://talent.docs.mercor.com/how-to/payments.md"
+        "cons": "https://talent.docs.mercor.com/how-to/id-verification.md"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "meridial",
@@ -1811,9 +2418,9 @@
       ],
       "listings": {
         "active": 483,
-        "last_90d": 511,
+        "last_90d": 518,
         "first_seen": "2026-06-08",
-        "last_seen": "2026-12-14"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
         "median": 23,
@@ -1857,15 +2464,33 @@
         "pros": "https://www.meridial.ai/faq",
         "cons": "https://www.meridial.ai/faq"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "micro1",
-      "name": "Micro1",
+      "name": "micro1",
       "status": "active",
       "status_since": null,
       "website": "https://www.micro1.ai",
-      "operator": null,
+      "operator": "micro1, Inc.",
       "hq": null,
       "hq_country": null,
       "founded": null,
@@ -1899,37 +2524,37 @@
         "You sign a contractor agreement through Deel"
       ],
       "listings": {
-        "active": 559,
-        "last_90d": 1196,
+        "active": 462,
+        "last_90d": 1168,
         "first_seen": "2026-01-03",
-        "last_seen": "2026-12-17"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
-        "median": 78,
-        "p25": 40,
-        "p75": 110,
-        "n": 523
+        "median": 90,
+        "p25": 45,
+        "p75": 125,
+        "n": 425
       },
       "top_domains": [
         {
           "domain": "Generalist",
-          "listings": 167
+          "listings": 76
         },
         {
-          "domain": "Legal",
-          "listings": 71
+          "domain": "Other experts",
+          "listings": 75
         },
         {
           "domain": "Healthcare",
-          "listings": 63
+          "listings": 64
         },
         {
-          "domain": "STEM",
-          "listings": 62
+          "domain": "Legal",
+          "listings": 54
         },
         {
           "domain": "Languages",
-          "listings": 58
+          "listings": 43
         }
       ],
       "trustpilot_organic": {
@@ -1946,18 +2571,37 @@
       "profile_url": "https://aitrainer.work/platforms/micro1",
       "sources": {
         "website": "https://www.micro1.ai",
+        "operator": "https://www.micro1.ai/legal/privacy-policy",
         "headcount": "https://www.linkedin.com/company/micro1/",
         "work_types": "https://www.micro1.ai",
         "classification": "https://library.micro1.ai/working/faqs",
         "payout_frequency": "https://library.micro1.ai/working/faqs",
-        "payment_methods": "https://library.micro1.ai/working/faqs",
+        "payment_methods": "https://library.micro1.ai/working/deel",
         "eligible_countries": "https://www.micro1.ai/experts",
-        "hiring_steps": "https://www.micro1.ai/experts",
+        "hiring_steps": "https://library.micro1.ai/getting-started/id-verification",
         "description": "https://www.micro1.ai/experts",
         "pros": "https://www.micro1.ai/experts",
-        "cons": "https://www.micro1.ai/experts"
+        "cons": "https://library.micro1.ai/getting-started/id-verification"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "mindrift",
@@ -1966,8 +2610,8 @@
       "status_since": null,
       "website": "https://mindrift.ai",
       "operator": "Toloka AI BV",
-      "hq": null,
-      "hq_country": null,
+      "hq": "Amsterdam, Netherlands",
+      "hq_country": "NL",
       "founded": null,
       "headcount": "501-1000",
       "work_types": [
@@ -1980,7 +2624,7 @@
         "payoneer",
         "paypal"
       ],
-      "eligible_countries": "Global except 17 sanctioned countries and about 35 unsupported territories; 18+; some projects add their own requirements",
+      "eligible_countries": "Global except 17 sanctioned countries, 8 occupied regions and about 40 other locations; Bangladesh, Ethiopia, Kenya, Nigeria and Pakistan are closed to new sign-ups; 18+",
       "hiring_steps": [
         "application",
         "assessment",
@@ -2000,28 +2644,28 @@
       ],
       "cons": [
         "Specialised projects need a CV, an assessment and ID verification",
-        "Not available in 17 sanctioned countries plus about 35 unsupported territories",
+        "Closed to 17 restricted countries and about 40 other locations",
         "Pay is set per project"
       ],
       "listings": {
-        "active": 194,
-        "last_90d": 1489,
+        "active": 150,
+        "last_90d": 1625,
         "first_seen": "2026-01-05",
-        "last_seen": "2026-12-01"
+        "last_seen": "2026-12-20"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
         {
-          "domain": "Generalist",
-          "listings": 112
-        },
-        {
           "domain": "Languages",
-          "listings": 46
+          "listings": 113
         },
         {
-          "domain": "Business",
-          "listings": 36
+          "domain": "Generalist",
+          "listings": 22
+        },
+        {
+          "domain": "Healthcare",
+          "listings": 15
         }
       ],
       "trustpilot_organic": {
@@ -2038,7 +2682,9 @@
       "profile_url": "https://aitrainer.work/platforms/mindrift",
       "sources": {
         "website": "https://mindrift.ai",
-        "operator": "https://mindrift.ai",
+        "operator": "https://mindrift.ai/legal/terms",
+        "hq": "https://mindrift.ai/about",
+        "hq_country": "https://mindrift.ai/about",
         "headcount": "https://www.linkedin.com/company/mindrift-ai/",
         "work_types": "https://mindrift.ai",
         "classification": "https://mindrift.ai/faq",
@@ -2049,9 +2695,27 @@
         "stated_pay": "https://mindrift.ai",
         "description": "https://mindrift.ai",
         "pros": "https://mindrift.ai",
-        "cons": "https://mindrift.ai/faq"
+        "cons": "https://mindrift.ai/legal/eligibility-and-geographic-restrictions"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "oneforma",
@@ -2113,6 +2777,24 @@
         "pros": "https://www.oneforma.com",
         "cons": "https://www.oneforma.com/help-center/general-inquiries/what-payment-methods-are-available-for-you/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2138,7 +2820,7 @@
         "airtm",
         "bank_transfer"
       ],
-      "eligible_countries": "About 50 countries; the list is not published. Needs a valid ID and mobile number from your country of residence.",
+      "eligible_countries": "Over 100 countries and territories listed in Outlier's Flexible Working Guidelines; needs a valid ID and mobile number from your country of residence.",
       "hiring_steps": [
         "application",
         "assessment",
@@ -2152,14 +2834,14 @@
         "Payout by PayPal, Airtm or ACH bank transfer"
       ],
       "cons": [
-        "Rates are not published before you sign up",
+        "Public rates are 'up to' figures; your rate varies by expertise, project and location",
         "You need an ID and phone number from your country of residence"
       ],
       "listings": {
         "active": 24,
         "last_90d": 35,
         "first_seen": "2025-12-30",
-        "last_seen": "2026-12-14"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
         "median": 25,
@@ -2177,11 +2859,11 @@
           "listings": 2
         },
         {
-          "domain": "Generalist",
-          "listings": 2
+          "domain": "Voice Acting",
+          "listings": 1
         },
         {
-          "domain": "Voice Acting",
+          "domain": "Generalist",
           "listings": 1
         },
         {
@@ -2203,19 +2885,37 @@
       "profile_url": "https://aitrainer.work/platforms/outlier-ai",
       "sources": {
         "website": "https://outlier.ai",
-        "operator": "https://outlier.ai",
+        "operator": "https://outlier.ai/legal/terms-of-use",
         "headcount": "https://www.linkedin.com/company/try-outlier/",
-        "work_types": "https://outlier.ai",
+        "work_types": "https://outlier.ai/faq",
         "classification": "https://outlier.ai/faq",
         "payout_frequency": "https://outlier.ai/faq",
         "payment_methods": "https://outlier.ai/faq",
-        "eligible_countries": "https://outlier.ai/faq",
+        "eligible_countries": "https://outlier.ai/legal/working-location-policy",
         "hiring_steps": "https://outlier.ai/faq",
-        "description": "https://outlier.ai",
+        "description": "https://outlier.ai/faq",
         "pros": "https://outlier.ai/faq",
-        "cons": "https://outlier.ai/faq"
+        "cons": "https://outlier.ai"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "pareto-ai",
@@ -2262,6 +2962,24 @@
         "description": "https://pareto.ai/experts",
         "pros": "https://pareto.ai/experts",
         "cons": "https://pareto.ai/experts"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -2323,6 +3041,24 @@
         "pros": "https://www.pasifloraai.com/how-it-works",
         "cons": "https://www.pasifloraai.com/careers"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2373,6 +3109,24 @@
         "description": "https://pila8.com/info/",
         "pros": "https://pila8.com/info/",
         "cons": "https://pila8.com/info/"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "not_published",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -2439,6 +3193,24 @@
         "pros": "https://www.prolific.com/participants",
         "cons": "https://www.prolific.com/participants"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2492,6 +3264,24 @@
         "pros": "https://remotasks.com",
         "cons": "https://remotasks.com"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2535,39 +3325,13 @@
         "ID verification through Persona"
       ],
       "listings": {
-        "active": 31,
-        "last_90d": 40,
+        "active": 0,
+        "last_90d": 38,
         "first_seen": "2026-03-23",
         "last_seen": "2026-11-19"
       },
-      "pay_observed_hourly_usd": {
-        "median": 55,
-        "p25": 50,
-        "p75": 78,
-        "n": 31
-      },
-      "top_domains": [
-        {
-          "domain": "STEM",
-          "listings": 11
-        },
-        {
-          "domain": "Software Engineering",
-          "listings": 7
-        },
-        {
-          "domain": "Generalist",
-          "listings": 3
-        },
-        {
-          "domain": "Mathematics",
-          "listings": 2
-        },
-        {
-          "domain": "Design",
-          "listings": 2
-        }
-      ],
+      "pay_observed_hourly_usd": null,
+      "top_domains": [],
       "trustpilot_organic": {
         "mean": 3.71,
         "ci95": [
@@ -2592,6 +3356,24 @@
         "description": "https://rex.zone",
         "pros": "https://rex.zone",
         "cons": "https://rex.zone/faqs"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -2656,6 +3438,24 @@
         "pros": "https://experts.risedatalabs.com/",
         "cons": "https://experts.risedatalabs.com/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2715,6 +3515,24 @@
         "pros": "https://experts.rustlabs.ai",
         "cons": "https://experts.rustlabs.ai"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2759,25 +3577,25 @@
         "Work comes as email invitations to projects you're matched to"
       ],
       "listings": {
-        "active": 109,
-        "last_90d": 109,
-        "first_seen": "2026-01-23",
-        "last_seen": "2026-12-14"
+        "active": 104,
+        "last_90d": 221,
+        "first_seen": "2026-01-19",
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
         "median": 16,
         "p25": 9,
-        "p75": 22,
-        "n": 64
+        "p75": 20,
+        "n": 61
       },
       "top_domains": [
         {
           "domain": "Languages",
-          "listings": 78
+          "listings": 74
         },
         {
           "domain": "Generalist",
-          "listings": 18
+          "listings": 17
         },
         {
           "domain": "Legal",
@@ -2805,6 +3623,24 @@
         "description": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/",
         "pros": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/",
         "cons": "https://www.rws.com/artificial-intelligence/train-ai-data-services/trainai-community/"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -2856,6 +3692,24 @@
         "pros": "https://scale.com/about",
         "cons": "https://scale.com/about"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2904,6 +3758,24 @@
         "description": "https://careers.sigma.ai/",
         "pros": "https://careers.sigma.ai/",
         "cons": "https://careers.sigma.ai/"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -2955,6 +3827,24 @@
         "pros": "https://www.silencio.network/",
         "cons": "https://www.silencio.network/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -2963,7 +3853,7 @@
       "status": "active",
       "status_since": null,
       "website": "https://sme.careers/",
-      "operator": "SuperAnnotate",
+      "operator": "SME Solutions Inc. (SuperAnnotate)",
       "hq": null,
       "hq_country": null,
       "founded": null,
@@ -2998,10 +3888,10 @@
         "Needs a Deel contract and ID verification before payment"
       ],
       "listings": {
-        "active": 275,
-        "last_90d": 280,
-        "first_seen": "2026-02-09",
-        "last_seen": "2026-12-14"
+        "active": 276,
+        "last_90d": 294,
+        "first_seen": "2026-03-31",
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
@@ -3018,8 +3908,8 @@
           "listings": 32
         },
         {
-          "domain": "Generalist",
-          "listings": 20
+          "domain": "Other experts",
+          "listings": 19
         },
         {
           "domain": "Design",
@@ -3030,19 +3920,37 @@
       "profile_url": "https://aitrainer.work/platforms/sme-careers",
       "sources": {
         "website": "https://sme.careers/",
-        "operator": "https://sme.careers/",
+        "operator": "https://sme.careers/privacy-policy",
         "headcount": "https://www.linkedin.com/company/sme-careers/",
-        "work_types": "https://docs.sme.careers/docs/welcome",
+        "work_types": "https://sme.careers/jobs",
         "classification": "https://docs.sme.careers/docs/contracting-via-deel",
         "payout_frequency": "https://docs.sme.careers/docs/weekly-payouts",
         "payment_methods": "https://docs.sme.careers/docs/contracting-via-deel",
         "eligible_countries": "https://docs.sme.careers/docs/ai-interview",
-        "hiring_steps": "https://docs.sme.careers/docs/welcome",
+        "hiring_steps": "https://docs.sme.careers/docs/the-screening-process",
         "description": "https://docs.sme.careers/docs/welcome",
         "pros": "https://docs.sme.careers/docs/welcome",
-        "cons": "https://docs.sme.careers/docs/welcome"
+        "cons": "https://docs.sme.careers/docs/qualification-exams"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "snorkel-ai",
@@ -3097,6 +4005,24 @@
         "pros": "https://snorkel.ai/expert-community/",
         "cons": "https://snorkel.ai/expert-community/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -3105,7 +4031,7 @@
       "status": "active",
       "status_since": null,
       "website": "https://sovrano.ai",
-      "operator": null,
+      "operator": "Sovrano AI, S.L.",
       "hq": "Barcelona, Spain",
       "hq_country": "ES",
       "founded": 2026,
@@ -3113,71 +4039,109 @@
       "work_types": [
         "rlhf",
         "model_evaluation",
-        "red_teaming"
+        "red_teaming",
+        "data_collection",
+        "data_labeling"
       ],
-      "classification": null,
+      "classification": "contractor",
       "payout_frequency": null,
-      "payment_methods": [],
-      "eligible_countries": null,
+      "payment_methods": [
+        "deel"
+      ],
+      "eligible_countries": "Anywhere Deel operates (more than 160 countries), except sanctioned countries including Russia, Belarus, Iran, Cuba and Syria, and occupied regions of Ukraine",
       "hiring_steps": [
         "application",
         "ai_interview"
       ],
-      "stated_pay": null,
-      "description": "Sovrano AI is a Barcelona team that grew out of CareerOS, a 2024 student job startup. It connects graduates and domain experts with paid AI evaluation work such as RLHF ranking, multilingual evaluation, fact-checking and red-teaming. Current listings are paid internships.",
+      "stated_pay": {
+        "min": 30,
+        "max": 150,
+        "unit": "per_hour",
+        "currency": "EUR",
+        "note": "Typically 30 to 150+ euros an hour, set by field and project"
+      },
+      "description": "Sovrano AI is a Barcelona company that grew out of CareerOS, started in 2022. It builds data and evaluations for physical AI and pays experts and students for AI evaluation work such as RLHF comparisons, document annotation and red-teaming.",
       "pros": [
         "Free to join, sign up with email or Google",
-        "Work on your own schedule",
-        "Built on a network of 100+ university partners"
+        "Work is remote and self-directed",
+        "Built on 200+ university partnerships"
       ],
       "cons": [
         "Includes a short AI skills interview",
         "Most listings are internships asking for a bachelor's or master's"
       ],
       "listings": {
-        "active": 16,
-        "last_90d": 32,
+        "active": 38,
+        "last_90d": 41,
         "first_seen": "2026-09-15",
-        "last_seen": "2026-12-12"
+        "last_seen": "2026-12-28"
       },
-      "pay_observed_hourly_usd": null,
+      "pay_observed_hourly_usd": {
+        "median": 82,
+        "p25": 82,
+        "p75": 82,
+        "n": 20
+      },
       "top_domains": [
         {
           "domain": "STEM",
-          "listings": 6
+          "listings": 16
         },
         {
           "domain": "Healthcare",
+          "listings": 6
+        },
+        {
+          "domain": "Data Science",
           "listings": 2
         },
         {
-          "domain": "Legal",
-          "listings": 1
-        },
-        {
-          "domain": "Software Engineering",
-          "listings": 1
+          "domain": "Accounting",
+          "listings": 2
         },
         {
           "domain": "Business",
-          "listings": 1
+          "listings": 2
         }
       ],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/sovrano-ai",
       "sources": {
         "website": "https://sovrano.ai",
+        "operator": "https://sovrano.ai/data-partnerships/",
         "hq": "https://sovrano.ai/about",
         "hq_country": "https://sovrano.ai/about",
         "founded": "https://sovrano.ai/about",
         "headcount": "https://www.linkedin.com/company/sovrano-ai/",
         "work_types": "https://sovrano.ai",
-        "hiring_steps": "https://sovrano.ai",
+        "classification": "https://sovrano.ai/support/payments/payments-tax-forms/",
+        "payment_methods": "https://sovrano.ai/support/payments/",
+        "eligible_countries": "https://sovrano.ai/support/payments/payments-where-deel-works/",
+        "hiring_steps": "https://sovrano.ai/for-experts/",
+        "stated_pay": "https://sovrano.ai/for-experts/",
         "description": "https://sovrano.ai/about",
         "pros": "https://sovrano.ai/about",
         "cons": "https://sovrano.ai"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "anyoneai",
@@ -3185,32 +4149,52 @@
       "status": "active",
       "status_since": null,
       "website": "https://jobs.anyoneai.com",
-      "operator": null,
-      "hq": null,
-      "hq_country": null,
-      "founded": null,
+      "operator": "Anyone AI, Inc.",
+      "hq": "Delaware, United States",
+      "hq_country": "US",
+      "founded": 2022,
       "headcount": null,
-      "work_types": [],
+      "work_types": [
+        "rlhf",
+        "model_evaluation",
+        "expert_data",
+        "coding"
+      ],
       "classification": null,
       "payout_frequency": null,
       "payment_methods": [],
-      "eligible_countries": null,
-      "hiring_steps": [],
-      "stated_pay": null,
-      "description": null,
-      "pros": [],
-      "cons": [],
+      "eligible_countries": "Listings by country across Latin America, Europe and Asia, plus Egypt; many marked fully remote",
+      "hiring_steps": [
+        "application"
+      ],
+      "stated_pay": {
+        "min": 7,
+        "max": 150,
+        "unit": "per_hour",
+        "currency": "USD",
+        "note": "Hourly ranges on the job board: $7-12 for evaluator roles, $40 for many STEM expert roles, $80-150 for accounting roles."
+      },
+      "description": "Anyone AI is a Delaware company that has supplied engineering talent from Latin America to data providers since 2022. Anyone AI Labs covers human evaluation, RLHF, fine-tuning data and RL environments. Its job board lists AI training roles with hourly pay.",
+      "pros": [
+        "Hourly pay shown on AI training listings",
+        "Accounting expert roles listed at $80-150 an hour",
+        "Roles listed across Latin America, Europe and Asia"
+      ],
+      "cons": [
+        "Evaluator roles are listed at $7-12 an hour",
+        "Many listings are tied to a specific country"
+      ],
       "listings": {
-        "active": 200,
+        "active": 154,
         "last_90d": 220,
         "first_seen": "2026-10-13",
-        "last_seen": "2026-12-14"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
-        "median": 55,
+        "median": 45,
         "p25": 40,
         "p75": 65,
-        "n": 56
+        "n": 47
       },
       "top_domains": [
         {
@@ -3219,7 +4203,7 @@
         },
         {
           "domain": "Software Engineering",
-          "listings": 76
+          "listings": 30
         },
         {
           "domain": "Mathematics",
@@ -3237,9 +4221,38 @@
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/anyoneai",
       "sources": {
-        "website": "https://jobs.anyoneai.com"
+        "website": "https://jobs.anyoneai.com/",
+        "operator": "https://www.anyoneai.com/en/privacy_policy",
+        "hq": "https://www.anyoneai.com/en/faq",
+        "hq_country": "https://www.anyoneai.com/en/faq",
+        "founded": "https://www.anyoneai.com/en/anyone-ai-labs",
+        "work_types": "https://www.anyoneai.com/en/anyone-ai-labs",
+        "eligible_countries": "https://jobs.anyoneai.com/",
+        "hiring_steps": "https://jobs.anyoneai.com/",
+        "stated_pay": "https://jobs.anyoneai.com/",
+        "description": "https://www.anyoneai.com/en/anyone-ai-labs",
+        "pros": "https://jobs.anyoneai.com/",
+        "cons": "https://jobs.anyoneai.com/"
       },
-      "last_checked": "2026-10-13"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "stellar-ai",
@@ -3303,6 +4316,24 @@
         "pros": "https://joinstellar.ai",
         "cons": "https://joinstellar.ai"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-10-12"
     },
     {
@@ -3361,6 +4392,24 @@
         "pros": "https://surgehq.ai/consultant-network",
         "cons": "https://surgehq.ai/consultant-network"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -3403,7 +4452,7 @@
       ],
       "listings": {
         "active": 0,
-        "last_90d": 55,
+        "last_90d": 143,
         "first_seen": "2026-01-28",
         "last_seen": "2026-11-09"
       },
@@ -3423,6 +4472,24 @@
         "pros": "https://jobs.telusdigital.com/jobs/18225873-evaluator-united-states",
         "cons": "https://jobs.telusdigital.com/jobs/18225873-evaluator-united-states"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -3431,61 +4498,71 @@
       "status": "active",
       "status_since": null,
       "website": "https://terac.com",
-      "operator": null,
-      "hq": null,
-      "hq_country": null,
+      "operator": "Terac Inc.",
+      "hq": "San Francisco, CA",
+      "hq_country": "US",
       "founded": null,
       "headcount": "11-50",
       "work_types": [
         "model_evaluation",
         "expert_data",
-        "research_studies"
+        "research_studies",
+        "data_collection",
+        "audio_speech"
       ],
-      "classification": null,
+      "classification": "contractor",
       "payout_frequency": "per_task",
-      "payment_methods": [],
-      "eligible_countries": null,
+      "payment_methods": [
+        "paypal",
+        "bank_transfer"
+      ],
+      "eligible_countries": "Age 18+; payouts in 90+ countries (homepage says experts in 150+)",
       "hiring_steps": [
         "application",
+        "id_verification",
         "ai_interview"
       ],
       "stated_pay": {
-        "min": 24,
-        "max": 40,
+        "min": 120,
+        "max": 150,
         "unit": "per_hour",
-        "currency": "USD"
+        "currency": "USD",
+        "note": "Roles featured on the terac.com homepage on 2026-12-28. Its FAQ says typical engagements range from $10 to $100 or more."
       },
-      "description": "Terac is an expert marketplace founded by Zac and Jack. It pays verified professionals for market research interviews and surveys, and for reviewing AI outputs in their field for AI labs. It says it has 160K+ registered experts and pays once a project is completed.",
+      "description": "Terac is an expert marketplace in San Francisco. It pays verified experts for research interviews, surveys, data collection and review of AI outputs for AI labs. It reports 580K+ registered experts.",
       "pros": [
-        "Two kinds of work: research interviews and AI output review",
-        "Homepage roles list $24-40 per hour worked",
+        "Payouts arrive within 1 to 3 business days of approval",
+        "Homepage roles list $120 to $150 per hour",
         "Payment terms are defined before a project starts"
       ],
       "cons": [
-        "Includes a short conversational AI interview",
-        "Usually needs undergraduate-level expertise or professional experience",
-        "Payment arrives after the project is completed"
+        "Identity verification and an AI interview are required",
+        "Usually needs undergraduate-level expertise or professional experience"
       ],
       "listings": {
-        "active": 32,
-        "last_90d": 207,
+        "active": 25,
+        "last_90d": 78,
         "first_seen": "2026-07-21",
-        "last_seen": "2026-12-16"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
         "median": 100,
         "p25": 70,
         "p75": 100,
-        "n": 21
+        "n": 15
       },
       "top_domains": [
         {
-          "domain": "Generalist",
-          "listings": 10
-        },
-        {
           "domain": "Business",
           "listings": 5
+        },
+        {
+          "domain": "Generalist",
+          "listings": 4
+        },
+        {
+          "domain": "Other experts",
+          "listings": 3
         },
         {
           "domain": "Finance",
@@ -3494,10 +4571,6 @@
         {
           "domain": "Legal",
           "listings": 3
-        },
-        {
-          "domain": "Accounting",
-          "listings": 2
         }
       ],
       "trustpilot_organic": {
@@ -3514,16 +4587,40 @@
       "profile_url": "https://aitrainer.work/platforms/terac",
       "sources": {
         "website": "https://terac.com",
+        "operator": "https://terac.com/legal/terms-of-service",
+        "hq": "https://terac.com/about",
+        "hq_country": "https://terac.com/legal/terms-of-service",
         "headcount": "https://www.linkedin.com/company/terac/",
-        "work_types": "https://terac.com",
-        "payout_frequency": "https://terac.com",
-        "hiring_steps": "https://terac.com",
+        "work_types": "https://terac.com/opportunities",
+        "classification": "https://terac.com/legal/terms-of-service",
+        "payout_frequency": "https://terac.com/resources/faq",
+        "payment_methods": "https://terac.com/resources/faq",
+        "eligible_countries": "https://terac.com/whats-new/2026-04-02-global-payouts",
+        "hiring_steps": "https://terac.com/resources/faq",
         "stated_pay": "https://terac.com",
-        "description": "https://terac.com",
-        "pros": "https://terac.com",
-        "cons": "https://terac.com"
+        "description": "https://terac.com/about",
+        "pros": "https://terac.com/resources/faq",
+        "cons": "https://terac.com/help"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "transperfect",
@@ -3583,6 +4680,24 @@
         "pros": "https://www.dataforce.ai",
         "cons": "https://www.dataforce.ai"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "not_published",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -3591,7 +4706,7 @@
       "status": "active",
       "status_since": null,
       "website": "https://www.turing.com",
-      "operator": null,
+      "operator": "Turing Enterprises, Inc.",
       "hq": "San Francisco, CA",
       "hq_country": "US",
       "founded": 2018,
@@ -3601,8 +4716,10 @@
         "coding"
       ],
       "classification": "contractor",
-      "payout_frequency": null,
-      "payment_methods": [],
+      "payout_frequency": "monthly",
+      "payment_methods": [
+        "bank_transfer"
+      ],
       "eligible_countries": null,
       "hiring_steps": [
         "application",
@@ -3610,22 +4727,22 @@
         "interview"
       ],
       "stated_pay": null,
-      "description": "Turing is a San Francisco company, founded in 2018, that post-trains large language models for AI labs. Contractors use industry, technical or academic expertise to improve model accuracy and reasoning. You'll set your rate in your profile, then take skill assessments and live interviews.",
+      "description": "Turing is a San Francisco company, founded in 2018, that supplies frontier AI labs with data, evaluations and RL environments. You apply to roles on its jobs portal; some require tests or a live interview.",
       "pros": [
-        "You set your expected rate on your profile",
-        "Remote work with US companies",
-        "Open to all skill levels"
+        "Remote roles listed on a public jobs portal",
+        "Paid monthly, processed on the 5th",
+        "Paid by local bank transfer or SWIFT"
       ],
       "cons": [
-        "Strong English required",
-        "Skill assessments and live interviews before matching",
-        "As a contractor you handle your own taxes"
+        "Some roles require tests and a live interview",
+        "Contractors handle their own taxes",
+        "PayPal and Airtm withdrawals are not supported"
       ],
       "listings": {
         "active": 427,
-        "last_90d": 458,
+        "last_90d": 428,
         "first_seen": "2026-03-10",
-        "last_seen": "2026-12-15"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": null,
       "top_domains": [
@@ -3638,34 +4755,55 @@
           "listings": 82
         },
         {
-          "domain": "Generalist",
-          "listings": 55
-        },
-        {
           "domain": "STEM",
           "listings": 47
         },
         {
-          "domain": "Healthcare",
-          "listings": 21
+          "domain": "Other experts",
+          "listings": 32
+        },
+        {
+          "domain": "Generalist",
+          "listings": 23
         }
       ],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/turing",
       "sources": {
-        "website": "https://www.turing.com/jobs",
-        "hq": "https://www.turing.com/jobs",
-        "hq_country": "https://www.turing.com/jobs",
-        "founded": "https://www.turing.com/jobs",
+        "website": "https://www.turing.com/company",
+        "operator": "https://www.turing.com/terms-of-service",
+        "hq": "https://www.turing.com/company",
+        "hq_country": "https://help.turing.com/articles/2834113361-the-turing-story",
+        "founded": "https://help.turing.com/articles/2834113361-the-turing-story",
         "headcount": "https://www.linkedin.com/company/turingcom/",
-        "work_types": "https://www.turing.com/jobs",
-        "classification": "https://www.turing.com/jobs",
-        "hiring_steps": "https://www.turing.com/jobs",
-        "description": "https://www.turing.com/jobs",
-        "pros": "https://www.turing.com/jobs",
-        "cons": "https://www.turing.com/jobs"
+        "work_types": "https://www.turing.com/company",
+        "classification": "https://help.turing.com/articles/9695053382-how-to-get-paid",
+        "payout_frequency": "https://help.turing.com/articles/9695053382-how-to-get-paid",
+        "payment_methods": "https://help.turing.com/articles/9695053382-how-to-get-paid",
+        "hiring_steps": "https://help.turing.com/articles/2020987592-apply-for-jobs-at-turing",
+        "description": "https://www.turing.com/company",
+        "pros": "https://help.turing.com/articles/2020987592-apply-for-jobs-at-turing",
+        "cons": "https://help.turing.com/articles/2020987592-apply-for-jobs-at-turing"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "uber-ai-solutions",
@@ -3728,6 +4866,24 @@
         "pros": "https://www.uber.com/us/en/earn/ai-solutions/",
         "cons": "https://www.uber.com/us/en/earn/ai-solutions/"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -3785,6 +4941,24 @@
         "pros": "https://www.verita-ai.com/for-experts",
         "cons": "https://www.verita-ai.com/for-experts"
       },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
       "last_checked": "2026-09-29"
     },
     {
@@ -3793,9 +4967,9 @@
       "status": "active",
       "status_since": null,
       "website": "https://www.vetto.ai",
-      "operator": null,
-      "hq": null,
-      "hq_country": null,
+      "operator": "Vetto Inc.",
+      "hq": "Menlo Park, CA",
+      "hq_country": "US",
       "founded": null,
       "headcount": "11-50",
       "work_types": [
@@ -3828,25 +5002,29 @@
         "Paid per approved task"
       ],
       "listings": {
-        "active": 12,
-        "last_90d": 20,
+        "active": 14,
+        "last_90d": 21,
         "first_seen": "2026-03-26",
-        "last_seen": "2026-12-15"
+        "last_seen": "2026-12-28"
       },
       "pay_observed_hourly_usd": {
-        "median": 48,
+        "median": 45,
         "p25": 40,
-        "p75": 61,
-        "n": 12
+        "p75": 62,
+        "n": 11
       },
       "top_domains": [
         {
           "domain": "Software Engineering",
-          "listings": 4
+          "listings": 5
         },
         {
           "domain": "Business",
           "listings": 2
+        },
+        {
+          "domain": "Finance",
+          "listings": 1
         },
         {
           "domain": "STEM",
@@ -3855,27 +5033,44 @@
         {
           "domain": "Design",
           "listings": 1
-        },
-        {
-          "domain": "Legal",
-          "listings": 1
         }
       ],
       "trustpilot_organic": null,
       "profile_url": "https://aitrainer.work/platforms/vetto",
       "sources": {
         "website": "https://www.vetto.ai",
+        "operator": "https://www.vetto.ai/privacy/",
+        "hq": "https://www.vetto.ai/privacy/",
+        "hq_country": "https://www.vetto.ai/privacy/",
         "headcount": "https://www.linkedin.com/company/vetto-ai/",
-        "work_types": "https://work.vetto.ai/opportunities",
-        "classification": "https://work.vetto.ai/opportunities/e1803a6d-12cc-4662-95c8-6572d7ec263e",
-        "payout_frequency": "https://work.vetto.ai/opportunities/e1803a6d-12cc-4662-95c8-6572d7ec263e",
-        "hiring_steps": "https://work.vetto.ai/opportunities/e1803a6d-12cc-4662-95c8-6572d7ec263e",
+        "work_types": "https://www.vetto.ai",
+        "classification": "https://www.vetto.ai/terms/",
+        "payout_frequency": "https://vetto.ai/community-connectors/",
+        "hiring_steps": "https://vetto.ai/talent",
         "stated_pay": "https://work.vetto.ai/opportunities",
         "description": "https://work.vetto.ai/opportunities/e1803a6d-12cc-4662-95c8-6572d7ec263e",
         "pros": "https://work.vetto.ai/opportunities/e1803a6d-12cc-4662-95c8-6572d7ec263e",
         "cons": "https://work.vetto.ai/opportunities/e1803a6d-12cc-4662-95c8-6572d7ec263e"
       },
-      "last_checked": "2026-09-29"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     },
     {
       "id": "welocalize",
@@ -3937,6 +5132,24 @@
         "description": "https://welodata.ai/join-the-community/",
         "pros": "https://welodata.ai/join-the-community/",
         "cons": "https://welodata.ai/join-the-community/"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "verified",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -4003,6 +5216,24 @@
         "description": "https://workada.com",
         "pros": "https://workada.com",
         "cons": "https://workada.com"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "verified",
+        "work_types": "verified",
+        "classification": "not_published",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
       },
       "last_checked": "2026-09-29"
     },
@@ -4072,7 +5303,304 @@
         "pros": "https://workbolt.ai/signup",
         "cons": "https://workbolt.ai/terms"
       },
-      "last_checked": "2026-09-28"
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "not_published",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "not_published",
+        "hiring_steps": "verified",
+        "stated_pay": "verified",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-09-29"
+    },
+    {
+      "id": "alpheva",
+      "name": "Alpheva",
+      "status": "active",
+      "status_since": null,
+      "website": "https://alpheva.ai",
+      "operator": null,
+      "hq": null,
+      "hq_country": null,
+      "founded": null,
+      "headcount": null,
+      "work_types": [
+        "rlhf",
+        "model_evaluation",
+        "expert_data",
+        "coding"
+      ],
+      "classification": "contractor",
+      "payout_frequency": null,
+      "payment_methods": [],
+      "eligible_countries": "Remote roles listed as Worldwide; some require a local licence or experience",
+      "hiring_steps": [
+        "application",
+        "assessment"
+      ],
+      "stated_pay": null,
+      "description": "Alpheva AI builds expert data, evaluations and agent environments for AI. Experts in fields like medicine, software, finance and law apply for remote, project-based contract work.",
+      "pros": [
+        "The domain exercise is paid at the role's rate",
+        "Each role lists its hourly range",
+        "Remote, asynchronous work with no minimum hours"
+      ],
+      "cons": [
+        "Applying does not guarantee work or pay"
+      ],
+      "listings": {
+        "active": 130,
+        "last_90d": 130,
+        "first_seen": "2026-09-09",
+        "last_seen": "2026-12-28"
+      },
+      "pay_observed_hourly_usd": null,
+      "top_domains": [
+        {
+          "domain": "STEM",
+          "listings": 26
+        },
+        {
+          "domain": "Other experts",
+          "listings": 23
+        },
+        {
+          "domain": "Business",
+          "listings": 21
+        },
+        {
+          "domain": "Legal",
+          "listings": 11
+        },
+        {
+          "domain": "Healthcare",
+          "listings": 10
+        }
+      ],
+      "trustpilot_organic": null,
+      "profile_url": "https://aitrainer.work/platforms/alpheva",
+      "sources": {
+        "website": "https://alpheva.ai",
+        "work_types": "https://alpheva.ai/experts/",
+        "classification": "https://alpheva.ai/jobs/112faaf5-9d4b-427c-81da-82ee55657f34/",
+        "eligible_countries": "https://alpheva.ai/jobs/",
+        "hiring_steps": "https://alpheva.ai/experts/",
+        "description": "https://alpheva.ai/experts/",
+        "pros": "https://alpheva.ai/experts/",
+        "cons": "https://alpheva.ai/terms/"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "not_published",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "unchecked",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
+    },
+    {
+      "id": "applied-work",
+      "name": "Applied Work",
+      "status": "active",
+      "status_since": null,
+      "website": "https://appliedwork.ai",
+      "operator": null,
+      "hq": null,
+      "hq_country": null,
+      "founded": null,
+      "headcount": null,
+      "work_types": [
+        "model_evaluation",
+        "expert_data",
+        "coding",
+        "red_teaming",
+        "data_collection",
+        "audio_speech"
+      ],
+      "classification": "contractor",
+      "payout_frequency": "weekly",
+      "payment_methods": [],
+      "eligible_countries": "Varies by role: many global, some US-only (approved states) or limited to listed regions",
+      "hiring_steps": [
+        "application",
+        "assessment"
+      ],
+      "stated_pay": null,
+      "description": "Applied Work supplies experts, managed programs and datasets for AI. Specialists take remote contract roles in software, security, law, medicine, finance and science, and paid research studies.",
+      "pros": [
+        "Approved work is paid weekly",
+        "Says it replies to every application within two weeks",
+        "Scope, rate and acceptance criteria are shared before work begins"
+      ],
+      "cons": [
+        "Role pages publish no hourly rate",
+        "Applying does not guarantee an assignment"
+      ],
+      "listings": {
+        "active": 30,
+        "last_90d": 30,
+        "first_seen": "2026-11-25",
+        "last_seen": "2026-12-28"
+      },
+      "pay_observed_hourly_usd": null,
+      "top_domains": [
+        {
+          "domain": "Software Engineering",
+          "listings": 10
+        },
+        {
+          "domain": "Business",
+          "listings": 4
+        },
+        {
+          "domain": "Healthcare",
+          "listings": 4
+        },
+        {
+          "domain": "STEM",
+          "listings": 3
+        },
+        {
+          "domain": "Legal",
+          "listings": 2
+        }
+      ],
+      "trustpilot_organic": null,
+      "profile_url": "https://aitrainer.work/platforms/applied-work",
+      "sources": {
+        "website": "https://appliedwork.ai",
+        "work_types": "https://appliedwork.ai/talent",
+        "classification": "https://appliedwork.ai/careers",
+        "payout_frequency": "https://appliedwork.ai/careers",
+        "eligible_countries": "https://appliedwork.ai/careers/roles",
+        "hiring_steps": "https://appliedwork.ai/talent",
+        "description": "https://appliedwork.ai/talent",
+        "pros": "https://appliedwork.ai/careers",
+        "cons": "https://appliedwork.ai/careers"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "not_published",
+        "hq": "not_published",
+        "hq_country": "not_published",
+        "founded": "not_published",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "not_published",
+        "eligible_countries": "verified",
+        "hiring_steps": "verified",
+        "stated_pay": "not_published",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
+    },
+    {
+      "id": "improv-arena",
+      "name": "Improv Arena",
+      "status": "active",
+      "status_since": null,
+      "website": "https://improvarena.com",
+      "operator": "Luvu, Inc.",
+      "hq": "Pittsburgh, PA",
+      "hq_country": "US",
+      "founded": null,
+      "headcount": null,
+      "work_types": [
+        "audio_speech",
+        "data_collection"
+      ],
+      "classification": "contractor",
+      "payout_frequency": "on_demand",
+      "payment_methods": [
+        "paypal",
+        "gift_card"
+      ],
+      "eligible_countries": "Adults 18+; native speakers of many languages; not available in Illinois; cash-out can be limited by region",
+      "hiring_steps": [],
+      "stated_pay": null,
+      "description": "Improv Arena is a voice game by Luvu, Inc. Adults record short spoken performances and earn coins they can cash out. Luvu licenses and sells the recordings to AI labs for model training.",
+      "pros": [
+        "Cash out from a minimum of $3 to $5",
+        "Pays by PayPal, Venmo or gift cards",
+        "Work from home on a phone or computer"
+      ],
+      "cons": [
+        "Recordings already licensed cannot be withdrawn",
+        "Not available to Illinois residents"
+      ],
+      "listings": {
+        "active": 29,
+        "last_90d": 40,
+        "first_seen": "2026-10-28",
+        "last_seen": "2026-12-28"
+      },
+      "pay_observed_hourly_usd": null,
+      "top_domains": [
+        {
+          "domain": "Languages",
+          "listings": 29
+        }
+      ],
+      "trustpilot_organic": null,
+      "profile_url": null,
+      "sources": {
+        "website": "https://improvarena.com",
+        "operator": "https://improvarena.com/terms",
+        "hq": "https://improvarena.com/terms",
+        "hq_country": "https://improvarena.com/terms",
+        "work_types": "https://improvarena.com/terms",
+        "classification": "https://improvarena.com/terms",
+        "payout_frequency": "https://improvarena.com/terms",
+        "payment_methods": "https://improvarena.com/terms",
+        "eligible_countries": "https://improvarena.com/terms",
+        "description": "https://improvarena.com/terms",
+        "pros": "https://improvarena.com/terms",
+        "cons": "https://improvarena.com/terms"
+      },
+      "field_status": {
+        "website": "verified",
+        "operator": "verified",
+        "hq": "verified",
+        "hq_country": "verified",
+        "founded": "not_published",
+        "headcount": "unchecked",
+        "work_types": "verified",
+        "classification": "verified",
+        "payout_frequency": "verified",
+        "payment_methods": "verified",
+        "eligible_countries": "verified",
+        "hiring_steps": "unchecked",
+        "stated_pay": "unchecked",
+        "description": "verified",
+        "pros": "verified",
+        "cons": "verified"
+      },
+      "last_checked": "2026-12-28"
     }
   ]
 }

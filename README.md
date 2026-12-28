@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23042850.svg)](https://doi.org/10.5281/zenodo.23042850)
 
-60 companies that pay people to train and evaluate AI models: expert networks, crowdwork platforms and data vendors. One record per company, covering how it hires, how it pays, what work it offers and what its job listings pay.
+63 companies that pay people to train and evaluate AI models: expert networks, crowdwork platforms and data vendors. One record per company, covering how it hires, how it pays, what work it offers and what its job listings pay.
 
-Version 2026.12, released 2026-12-17. Browse and filter it online: [AI training companies dataset on aitrainer.work](https://aitrainer.work/open-data/companies "AI training companies dataset: hiring, pay and work facts").
+Version 2026.12.1, released 2026-12-28. Browse and filter it online: [AI training companies dataset on aitrainer.work](https://aitrainer.work/open-data/companies "AI training companies dataset: hiring, pay and work facts").
 
 ## Files
 
@@ -19,7 +19,7 @@ Each record has two kinds of fields.
 
 **Checked facts.** Every curated field is checked by hand against a primary source: the company's own site (about page, careers page, help centre, terms), a filing, or a news report for founding year and parent company. Headcount is the size band the company selects on its public LinkedIn page, read while logged out. The `sources` object gives the URL behind every checked field, and `last_checked` gives the date. When a company doesn't publish a fact, the field is `null`. No field is copied from a third-party directory.
 
-**Listing statistics.** Computed from the job listings aitrainer.work has observed on each platform since tracking began on it, open and closed. These exist only for the 26 companies whose listings are tracked (`listings` is set).
+**Listing statistics.** Computed from the job listings aitrainer.work has observed on each platform since tracking began on it, open and closed. These exist only for the 29 companies whose listings are tracked (`listings` is set).
 
 ## Fields
 
@@ -50,25 +50,26 @@ Each record has two kinds of fields.
 | `trustpilot_organic` | object or null | `{mean, ci95, organic_share, reviews_collected, collected, source}`: mean rating of organic (not company-invited) Trustpilot reviews from the [aitrainer.work Trustpilot study](https://doi.org/10.5281/zenodo.23018069 "What Trustpilot Scores Measure for AI Training Platforms"). Only platforms with 30+ organic reviews. Not Trustpilot's TrustScore |
 | `profile_url` | URL or null | Company profile on aitrainer.work |
 | `sources` | object | Source URL for each checked field |
+| `field_status` | object | For each curated field: `verified`, `not_published` (we looked and the company does not state it) or `unchecked` |
 | `last_checked` | date | Date the record was last checked |
 
 ## Coverage in this version
 
 | Field | Companies with a value |
 |---|---|
-| Companies | 60 |
+| Companies | 63 |
 | Headcount band | 52 |
-| Worker classification | 32 |
-| Payout frequency | 33 |
-| Hiring steps | 44 |
-| Payment methods | 27 |
-| Eligible countries | 25 |
-| Parent or operator | 17 |
-| Stated pay | 18 |
-| Headquarters | 16 |
-| Founding year | 14 |
-| Listing statistics | 26 |
-| Observed hourly pay (10+ listings) | 16 |
+| Worker classification | 40 |
+| Payout frequency | 38 |
+| Hiring steps | 49 |
+| Payment methods | 33 |
+| Eligible countries | 35 |
+| Parent or operator | 30 |
+| Stated pay | 22 |
+| Headquarters | 22 |
+| Founding year | 20 |
+| Listing statistics | 29 |
+| Observed hourly pay (10+ listings) | 14 |
 | Trustpilot organic rating (30+ organic reviews) | 9 |
 
 ## Limitations
@@ -84,7 +85,7 @@ A new release is published each month. Each release is archived on Zenodo as a n
 
 ## Citation
 
-> Romeo, P. (2026). *AI Training Companies Dataset* (version 2026.12). aitrainer.work. https://doi.org/10.5281/zenodo.23042850
+> Romeo, P. (2026). *AI Training Companies Dataset* (version 2026.12.1). aitrainer.work. https://doi.org/10.5281/zenodo.23042850
 
 GitHub's "Cite this repository" button reads `CITATION.cff`.
 
